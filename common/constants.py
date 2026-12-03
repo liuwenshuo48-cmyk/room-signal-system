@@ -1,0 +1,22 @@
+"""各实验统一使用的音频、扫频和通信参数。"""
+
+FS = 48_000  # Hz
+CHANNELS = 1
+WAV_BIT_DEPTHS = (16, 24)
+SWEEP_F0 = 100  # Hz
+SWEEP_F1 = 16_000  # Hz
+SWEEP_DURATION = 8.0  # 秒
+SWEEP_SILENCE = 1.0  # 秒，每端
+
+FC1 = 4_000  # Hz
+FC2 = 7_000  # Hz
+BAUD = 50  # 符号/秒
+BAUD_MIN = 20
+BAUD_MAX = 200
+C = 343.0  # m/s，约 20 °C
+
+PREAMBLE_DURATION = 0.3  # 秒
+FRAME_SILENCE = 0.1  # 秒
+SYNC_WORD = "1010110011100001"
+LENGTH_BITS = 8
+MAX_PAYLOAD_BYTES = (1 << LENGTH_BITS) - 1

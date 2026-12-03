@@ -157,7 +157,8 @@
 | S | 演示脚本 | 12/13 | ☐ | |
 | S | 备份视频与讲稿 | 12/20 | ☐ | |
 | S | 彩排 | 12/21~12/24 | ☐ | |
-| M | 常量文件、函数桩、群公告、确认汇报日期 | 12/4 | ☐ | |
+| M | 仓库骨架、常量文件、函数桩 | 12/4 | ☑ | 各岗位按第 7 节补实现 |
+| M | 群公告、确认汇报日期 | 12/4 | ☐ | |
 | M | 报告大纲 | 12/8 | ☐ | |
 | M | 报告引言与理论部分 | 12/13 | ☐ | |
 | M | 报告初稿 | 12/20 | ☐ | |
@@ -317,8 +318,10 @@ def equalize(rx: np.ndarray, ir: np.ndarray, eps: float = 1e-2) -> np.ndarray:
 ```
 .
 ├── README.md              本文件(M 维护)
+├── .gitignore             本地录音和 Python 临时文件规则
 ├── requirements.txt       依赖列表
 ├── common/                公共常量和函数(见第 7 节)
+│   ├── __init__.py
 │   ├── constants.py
 │   ├── audio_io.py
 │   ├── channel.py
@@ -343,7 +346,7 @@ def equalize(rx: np.ndarray, ir: np.ndarray, eps: float = 1e-2) -> np.ndarray:
 ### 8.2 基本规则
 
 1. **每人只改自己负责的目录。** 需要改 `common/` 里别人负责的文件,先在群里和对方、M 商量。
-2. **提交前先拉取最新代码**:`git pull`,再 `git push`。
+2. **统一在 `main` 分支协作。** 开工前运行 `git pull --ff-only`。提交后用 `git push` 推送。如果 Git 提示历史不一致，先联系 M 协调，不要强制推送。
 3. **提交信息格式**:`[岗位] 做了什么`,例如 `[A] 添加 estimate_ir 并测试教室数据`。
 4. **每天收工前提交一次**,哪怕没做完;不要把成果只留在自己电脑上。
 5. **不要覆盖他人文件。** 重名时自己改名,改动旧文件就升版本号(`v1` 变 `v2`)。
@@ -372,7 +375,10 @@ def equalize(rx: np.ndarray, ir: np.ndarray, eps: float = 1e-2) -> np.ndarray:
 - 添加改动:`git add .`
 - 提交:`git commit -m "[A] 添加 estimate_ir"`
 - 推送:`git push`
-- 安装依赖:`pip install -r requirements.txt`
+- 在仓库根目录用 Python 3.10 或更新版本安装依赖:`python -m pip install -r requirements.txt`
+- 检查公共接口能否导入:`python -c "import common; from common import audio_io, channel, modem, fdm, sim"`
+
+公共函数目前是接口占位。可以正常导入，调用尚未实现的函数会抛出 `NotImplementedError`。
 
 `requirements.txt` 内容:`numpy`、`scipy`、`matplotlib`、`sounddevice`、`soundfile`、`librosa`(每行一个)。
 
