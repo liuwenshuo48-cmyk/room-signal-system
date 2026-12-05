@@ -1,0 +1,154 @@
+{
+  "pcm_loopback": [
+    {
+      "ok": true,
+      "text": "OUC",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24000,
+      "frame_start_sample": 43200,
+      "phase_deg": -0.005190907310866958,
+      "detection_score": 0.9932699600460726,
+      "frame_bits": 56,
+      "payload_bytes": 3
+    },
+    {
+      "ok": true,
+      "text": "HELLO",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24000,
+      "frame_start_sample": 43200,
+      "phase_deg": 0.005440352734146048,
+      "detection_score": 0.9952305034121048,
+      "frame_bits": 72,
+      "payload_bytes": 5
+    }
+  ],
+  "A_Role_Final_Submission/classroom_ir/classroom_pos1_new_take1_aligned_ir.npy": [
+    {
+      "ok": true,
+      "text": "OUC",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24936,
+      "frame_start_sample": 44136,
+      "phase_deg": -79.16240155429384,
+      "detection_score": 0.35625496324981776,
+      "frame_bits": 56,
+      "payload_bytes": 3
+    },
+    {
+      "ok": false,
+      "text": "",
+      "reason": "sync word mismatch",
+      "preamble_start_sample": 24848,
+      "frame_start_sample": 44048,
+      "phase_deg": -144.16993747071956,
+      "detection_score": 0.4389297744760202
+    }
+  ],
+  "A_Role_Final_Submission/classroom_ir/classroom_pos1_new_take2_aligned_ir.npy": [
+    {
+      "ok": true,
+      "text": "OUC",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24936,
+      "frame_start_sample": 44136,
+      "phase_deg": -31.50729380815018,
+      "detection_score": 0.36820360820727255,
+      "frame_bits": 56,
+      "payload_bytes": 3
+    },
+    {
+      "ok": false,
+      "text": "",
+      "reason": "frame CRC failed",
+      "preamble_start_sample": 25050,
+      "frame_start_sample": 44250,
+      "phase_deg": 111.75059047677676,
+      "detection_score": 0.4286891002905647
+    }
+  ],
+  "A_Role_Final_Submission/classroom_ir/classroom_pos1_new_take3_aligned_ir.npy": [
+    {
+      "ok": true,
+      "text": "OUC",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24936,
+      "frame_start_sample": 44136,
+      "phase_deg": -15.032422252062887,
+      "detection_score": 0.3890960646006075,
+      "frame_bits": 56,
+      "payload_bytes": 3
+    },
+    {
+      "ok": true,
+      "text": "HELLO",
+      "reason": "CRC passed",
+      "preamble_start_sample": 24243,
+      "frame_start_sample": 43443,
+      "phase_deg": -176.4142876047268,
+      "detection_score": 0.44359471971650244,
+      "frame_bits": 72,
+      "payload_bytes": 5
+    }
+  ],
+  "A_Role_Final_Submission/corridor_ir/corridor_pos1_take1_aligned_ir.npy": [
+    {
+      "ok": false,
+      "text": "",
+      "reason": "no reliable preamble",
+      "preamble_start_sample": null,
+      "frame_start_sample": null,
+      "phase_deg": null,
+      "detection_score": 0.26797436390126167
+    },
+    {
+      "ok": false,
+      "text": "",
+      "reason": "sync word mismatch",
+      "preamble_start_sample": 24245,
+      "frame_start_sample": 43445,
+      "phase_deg": -77.83706744794804,
+      "detection_score": 0.485413286078911
+    }
+  ],
+  "A_Role_Final_Submission/corridor_ir/corridor_pos1_take2_aligned_ir.npy": [
+    {
+      "ok": false,
+      "text": "",
+      "reason": "no reliable preamble",
+      "preamble_start_sample": null,
+      "frame_start_sample": null,
+      "phase_deg": null,
+      "detection_score": 0.29461173775809535
+    },
+    {
+      "ok": false,
+      "text": "",
+      "reason": "sync word mismatch",
+      "preamble_start_sample": 24244,
+      "frame_start_sample": 43444,
+      "phase_deg": -141.04350347417144,
+      "detection_score": 0.43884522239275964
+    }
+  ],
+  "A_Role_Final_Submission/corridor_ir/corridor_pos1_take3_aligned_ir.npy": [
+    {
+      "ok": false,
+      "text": "",
+      "reason": "no reliable preamble",
+      "preamble_start_sample": null,
+      "frame_start_sample": null,
+      "phase_deg": null,
+      "detection_score": 0.2930181500766006
+    },
+    {
+      "ok": false,
+      "text": "",
+      "reason": "sync word mismatch",
+      "preamble_start_sample": 24239,
+      "frame_start_sample": 43439,
+      "phase_deg": 154.15554680395152,
+      "detection_score": 0.49391775575860364
+    }
+  ]
+}
