@@ -1,0 +1,15 @@
+{
+  "schema": "C_capture_v1",
+  "recording_id": "1204_C_d10_vol50_extra_v3",
+  "source": "microphone",
+  "device_name": "麦克风阵列 (Realtek(R) Audio)",
+  "requested_device": "1",
+  "fs_hz": 48000,
+  "channels": 1,
+  "samples": 720000,
+  "duration_s": 15.0,
+  "input_overflow": false,
+  "callback_status": "",
+  "peak": 0.227447509765625,
+  "near_full_scale_fraction": 0.0
+}
