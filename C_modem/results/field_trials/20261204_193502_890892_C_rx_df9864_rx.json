@@ -1,0 +1,59 @@
+{
+  "schema": "C_field_rx_v1",
+  "trial": {
+    "trial_id": "20261204_193502_890892_C_rx_df9864",
+    "source": "acoustic",
+    "input_file": "E:\\信号与系统\\room-signal-system\\data\\raw\\C\\1204_C_d20_v1.wav",
+    "reference_digest": "b0b8445ec09785ef4f006ddc1a035ff778e377df0a479a49840e34d4d8ecdada",
+    "carrier_hz": 4000,
+    "baud": 50,
+    "distance_m": 2.0,
+    "volume_percent": 50,
+    "room": "宿舍",
+    "phone": "iPhone 15 Pro",
+    "microphone": "麦克风阵列 (Realtek(R) Audio)",
+    "duration_s": 15.0,
+    "peak": 0.33929443359375,
+    "near_full_scale_fraction": 0.0,
+    "input_overflow": false,
+    "crc_ok": false,
+    "reason": "no reliable preamble",
+    "reference_available": true,
+    "text_matches": false,
+    "payload_bit_errors": null,
+    "payload_bits_compared": 0,
+    "payload_ber": null,
+    "ber_reason": "synchronization unavailable"
+  },
+  "receiver": {
+    "ok": false,
+    "text": "",
+    "reason": "no reliable preamble",
+    "preamble_start_sample": null,
+    "frame_start_sample": null,
+    "phase_deg": null,
+    "detection_score": 0.30862344013246934
+  },
+  "input_sha256": "0f82e82594d4c696bc23a7ff49d3b54d99a8ae5eb5981e089eaae1d89ee4cd60",
+  "reference_file": "E:\\信号与系统\\room-signal-system\\materials\\C\\06_tools\\tx\\1204_C_OUC_v1.json",
+  "recording_metadata": {
+    "schema": "C_capture_v1",
+    "recording_id": "1204_C_d20_v1",
+    "source": "microphone",
+    "device_name": "麦克风阵列 (Realtek(R) Audio)",
+    "requested_device": "1",
+    "fs_hz": 48000,
+    "channels": 1,
+    "samples": 720000,
+    "duration_s": 15.0,
+    "input_overflow": false,
+    "callback_status": "",
+    "peak": 0.33929443359375,
+    "near_full_scale_fraction": 0.0
+  },
+  "conditions_note": {
+    "status": "user followed requested 2 m recording sequence",
+    "volume_is_approximate": true,
+    "phone_and_room": "same iPhone 15 Pro and dormitory as preceding distance trials"
+  }
+}

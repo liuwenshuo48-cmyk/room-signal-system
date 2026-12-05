@@ -1,0 +1,22 @@
+{
+  "source": "acoustic",
+  "reference_digest": "b0b8445ec09785ef4f006ddc1a035ff778e377df0a479a49840e34d4d8ecdada",
+  "carrier_hz": 4000,
+  "baud": 50,
+  "distance_m": 0.3,
+  "volume_percent": 50.0,
+  "room": "宿舍",
+  "phone": "iPhone 15 Pro",
+  "microphone": "麦克风阵列 (Realtek(R) Audio)",
+  "trials": 3,
+  "crc_passes": 3,
+  "reference_trials": 3,
+  "message_successes": 3,
+  "ber_evaluable_trials": 3,
+  "payload_bit_errors": 0,
+  "payload_bits_compared": 72,
+  "crc_pass_rate": 1.0,
+  "reference_message_success_rate": 1.0,
+  "conditional_payload_ber": 0.0,
+  "ber_unavailable_trials": 0
+}

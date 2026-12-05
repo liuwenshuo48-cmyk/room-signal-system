@@ -1,0 +1,54 @@
+{
+  "seed": 20261204,
+  "positive_cases": 90,
+  "positive_passed": 90,
+  "max_abs_timing_error_samples": 0,
+  "max_abs_phase_error_deg": 0.8165143214331465,
+  "negative_cases": [
+    {
+      "case": "silence",
+      "rejected": true,
+      "no_text": true,
+      "reason": "no signal"
+    },
+    {
+      "case": "noise_only",
+      "rejected": true,
+      "no_text": true,
+      "reason": "no reliable preamble"
+    },
+    {
+      "case": "short_recording",
+      "rejected": true,
+      "no_text": true,
+      "reason": "recording shorter than preamble"
+    },
+    {
+      "case": "preamble_only",
+      "rejected": true,
+      "no_text": true,
+      "reason": "incomplete header"
+    },
+    {
+      "case": "truncated_payload",
+      "rejected": true,
+      "no_text": true,
+      "reason": "incomplete frame"
+    },
+    {
+      "case": "bad_payload_crc",
+      "rejected": true,
+      "no_text": true,
+      "reason": "frame CRC failed"
+    },
+    {
+      "case": "bad_sync_word",
+      "rejected": true,
+      "no_text": true,
+      "reason": "sync word mismatch"
+    }
+  ],
+  "empty_payload_ok": true,
+  "invalid_inputs_rejected": 2,
+  "scope": "Predeclared synthetic grid: 2 carriers x 3 delays x 5 phases x 3 SNR settings"
+}

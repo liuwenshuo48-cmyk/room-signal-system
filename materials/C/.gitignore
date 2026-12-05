@@ -1,0 +1,3 @@
+# Original simulation arrays can be regenerated. Keep compact release data shareable.
+*.npz
+!11_research_release/data/*.npz

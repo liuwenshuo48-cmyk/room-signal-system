@@ -1,0 +1,4 @@
+batch,independent_recordings,crc_and_text_successes,failures,observed_success_rate,payload_bit_errors,payload_bits_compared,conditional_payload_ber,ber_unavailable_recordings
+original,3,1,2,0.3333333333333333,0,48,0.0,1
+additional,3,3,0,1.0,0,72,0.0,0
+combined,6,4,2,0.6666666666666666,0,120,0.0,1

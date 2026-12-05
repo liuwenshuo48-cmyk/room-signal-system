@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "text": "你好，房间！Hello, room!",
+  "reason": "CRC passed",
+  "preamble_start_sample": 6588,
+  "frame_start_sample": 25788,
+  "phase_deg": 72.88826684499831,
+  "detection_score": 0.9510884027954494,
+  "frame_bits": 272,
+  "payload_bytes": 30,
+  "input_file": "materials\\C\\03_sync\\simulated_recording.wav"
+}

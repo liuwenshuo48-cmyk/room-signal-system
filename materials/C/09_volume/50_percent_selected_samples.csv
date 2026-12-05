@@ -1,0 +1,4 @@
+sample,recording,distance_m,volume_percent_estimate,crc_ok,text_matches,payload_bit_errors,payload_bits_compared,result_file
+1,1204_C_d10_vol50_extra_v1.wav,1.0,50,True,True,0,24,C_modem\results\field_trials\20261204_195222_821485_C_rx_e1e7a9_rx.json
+2,1204_C_d10_vol50_extra_v2.wav,1.0,50,True,True,0,24,C_modem\results\field_trials\20261204_195222_937948_C_rx_ef7317_rx.json
+3,1204_C_d10_vol50_extra_v3.wav,1.0,50,True,True,0,24,C_modem\results\field_trials\20261204_195223_041407_C_rx_c31d3b_rx.json

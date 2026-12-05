@@ -1,0 +1,4 @@
+distance_m,trials,crc_passes,crc_pass_rate,payload_bit_errors,payload_bits_compared,conditional_payload_ber,ber_unavailable_trials
+0.3,6,6,1.0,0,144,0.0,0
+1.0,6,4,0.6666666666666666,0,120,0.0,1
+2.0,6,0,0.0,6,48,0.125,4

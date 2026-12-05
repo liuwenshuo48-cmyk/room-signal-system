@@ -1,0 +1,4 @@
+condition,successes,trials,success_proportion,ci_low,ci_high,payload_errors,payload_bits,conditional_payload_ber,ber_unavailable_trials
+30,3,3,1.0,0.2924017738212867,1.0,0,72,0.0,0
+50,4,6,0.6666666666666666,0.22277809550351219,0.9567281317072583,0,120,0.0,1
+70,3,3,1.0,0.2924017738212867,1.0,0,72,0.0,0

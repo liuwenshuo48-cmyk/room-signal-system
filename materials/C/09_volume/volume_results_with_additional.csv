@@ -1,0 +1,4 @@
+volume_percent,trials,crc_passes,crc_pass_rate,payload_bit_errors,payload_bits_compared,conditional_payload_ber,ber_unavailable_trials
+30,3,3,1.0,0,72,0.0,0
+50,6,4,0.6666666666666666,0,120,0.0,1
+70,3,3,1.0,0,72,0.0,0

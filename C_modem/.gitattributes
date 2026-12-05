@@ -1,0 +1,9 @@
+# Preserve exact bytes for reproducible source/document integrity manifests.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.pdf binary
+*.png binary
+*.wav binary
+*.npy binary
+*.npz binary
+*.tiff binary
+*.svg -text -whitespace linguist-generated

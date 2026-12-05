@@ -1,0 +1,20 @@
+{
+  "document_pairs": 41,
+  "figure_groups": 9,
+  "figure_pdf_variants": 36,
+  "figure_checks": 72,
+  "alignment_reports": 36,
+  "minimum_font_pt": {
+    "en/paper": 9.5,
+    "en/presentation": 14.25,
+    "zh-CN/paper": 9.5,
+    "zh-CN/presentation": 14.25
+  },
+  "report_pages": {
+    "C_Research_Report_EN.pdf": 17,
+    "C_Research_Report_ZH.pdf": 16
+  },
+  "frozen_condition_recordings": 24,
+  "code_and_data_integrity": "PASS",
+  "microphone_opened": false
+}

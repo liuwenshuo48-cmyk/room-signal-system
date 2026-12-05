@@ -1,0 +1,18 @@
+[
+  {
+    "file": "C_Research_Report_EN.pdf",
+    "method": "PyMuPDF decoded text spans",
+    "minimum_text_font_pt": 8.0,
+    "threshold_pt": 5,
+    "verdict": "PASS",
+    "simple_stream_scanner": "NOT AUDITABLE: layered ASCII85/Flate encoding; diagnostic retained"
+  },
+  {
+    "file": "C_Research_Report_ZH.pdf",
+    "method": "PyMuPDF decoded text spans",
+    "minimum_text_font_pt": 8.0,
+    "threshold_pt": 5,
+    "verdict": "PASS",
+    "simple_stream_scanner": "NOT AUDITABLE: layered ASCII85/Flate encoding; diagnostic retained"
+  }
+]

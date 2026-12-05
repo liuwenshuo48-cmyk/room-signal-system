@@ -1,0 +1,2 @@
+# Optional dependency for rebuilding PDF reports; core modem dependencies stay unchanged.
+reportlab

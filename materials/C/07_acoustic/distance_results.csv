@@ -1,0 +1,4 @@
+distance_m,volume_percent_estimate,independent_recordings,crc_passes,crc_failures,crc_pass_rate,payload_bit_errors,payload_bits_compared,conditional_payload_ber,ber_unavailable_trials
+0.3,50.0,3,3,0,1.0,0,72,0.0,0
+1.0,50,3,1,2,0.3333333333333333,0,48,0.0,1
+2.0,50,3,0,3,0.0,,0,,3

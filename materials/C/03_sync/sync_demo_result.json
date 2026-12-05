@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "text": "你好，房间！Hello, room!",
+  "reason": "CRC passed",
+  "preamble_start_sample": 6588,
+  "frame_start_sample": 25788,
+  "phase_deg": 72.88826684499831,
+  "detection_score": 0.9510884027954494,
+  "frame_bits": 272,
+  "payload_bytes": 30,
+  "input_text": "你好，房间！Hello, room!",
+  "seed": 20261204,
+  "fs_hz": 48000,
+  "carrier_hz": 4000,
+  "baud": 50,
+  "true_delay_samples": 6588,
+  "true_phase_deg": 73.0,
+  "packet_snr_db": 10.0,
+  "channel_gain": 0.6,
+  "wav_scale": 0.7714054066127675,
+  "timing_error_samples": 0,
+  "scope": "Synthetic constant phase, delay and AWGN; PCM16 file roundtrip; no acoustic test"
+}

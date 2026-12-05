@@ -1,0 +1,37 @@
+{
+  "seed": 20261204,
+  "bits": 512,
+  "fs_hz": 48000,
+  "carrier_hz": 4000,
+  "baud": 50,
+  "duration_s": 10.24,
+  "smoothing": "Unit-sum symmetric Hann convolution of rectangular baseband; edge padding; offline centered alignment",
+  "kernel_samples": 961,
+  "kernel_span_s": 0.02,
+  "psd_method": "One-sided Welch; Hann analysis window; no detrending; density scaling",
+  "welch_segment_samples": 48000,
+  "overlap_samples": 24000,
+  "welch_segments": 19,
+  "frequency_resolution_hz": 1.0,
+  "normalization": "Each PSD integrates to unit total power across all one-sided frequencies",
+  "in_band_half_width_hz": 150,
+  "rectangular": {
+    "welch_total_power": 0.4999999999999975,
+    "out_of_band_fraction": 0.03374521516333994,
+    "symmetric_99_percent_bandwidth_hz": 1032.0
+  },
+  "smoothed": {
+    "welch_total_power": 0.3962088804512125,
+    "out_of_band_fraction": 6.267942423192612e-07,
+    "symmetric_99_percent_bandwidth_hz": 76.0
+  },
+  "raw_rectangular_mean_square": 0.4999999999999991,
+  "raw_smoothed_mean_square": 0.3978702335725895,
+  "out_of_band_fraction_reduction_db": 47.31087203176156,
+  "main_rectangular_bit_errors": 0,
+  "main_smoothed_bit_errors": 0,
+  "compatibility_cases": 32,
+  "compatibility_bits_per_method": 4096,
+  "all_compatibility_cases_passed": true,
+  "scope": "Single fixed-seed descriptive PSD comparison; noiseless known timing/phase; no acoustic test"
+}

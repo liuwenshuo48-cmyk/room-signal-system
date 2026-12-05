@@ -1,0 +1,81 @@
+{
+  "experiment": "DSB-SC coherent demodulation: software simulation",
+  "fs_hz": 48000,
+  "carrier_hz": 4000,
+  "duration_s": 1.2,
+  "message_frequencies_hz": [
+    100.0,
+    200.0
+  ],
+  "message_weights": [
+    0.7,
+    0.3
+  ],
+  "lowpass_hz": 500.0,
+  "filter_order": 6,
+  "filter_method": "Butterworth SOS, forward-backward (offline)",
+  "excluded_edge_s_each": 0.1,
+  "evaluated_samples": 48000,
+  "phase_points": 73,
+  "max_gain_error": 2.5974105222204003e-06,
+  "max_amplitude_error": 2.5973921152777635e-06,
+  "recovery_0_deg_nrmse": 6.585015359048178e-06,
+  "selected_results": [
+    {
+      "phase_deg": 0,
+      "theory_gain": 1.0,
+      "simulated_gain": 0.9999974025894781,
+      "theory_amplitude": 1.0,
+      "simulated_rms_ratio": 0.9999974026078847,
+      "gain_error": 2.5974105218873333e-06,
+      "amplitude_error": 2.5973921152777635e-06
+    },
+    {
+      "phase_deg": 45,
+      "theory_gain": 0.7071067811865476,
+      "simulated_gain": 0.7071049445403317,
+      "theory_amplitude": 0.7071067811865476,
+      "simulated_rms_ratio": 0.70710494455329,
+      "gain_error": 1.8366462158914132e-06,
+      "amplitude_error": 1.8366332575903144e-06
+    },
+    {
+      "phase_deg": 90,
+      "theory_gain": 6.123233995736766e-17,
+      "simulated_gain": -2.7357226739011635e-13,
+      "theory_amplitude": 6.123233995736766e-17,
+      "simulated_rms_ratio": 8.556168176218418e-13,
+      "gain_error": 2.7363349973007373e-13,
+      "amplitude_error": 8.555555852818844e-13
+    },
+    {
+      "phase_deg": 180,
+      "theory_gain": -1.0,
+      "simulated_gain": -0.9999974025894796,
+      "theory_amplitude": 1.0,
+      "simulated_rms_ratio": 0.9999974026078854,
+      "gain_error": 2.5974105204440434e-06,
+      "amplitude_error": 2.5973921146116297e-06
+    },
+    {
+      "phase_deg": 270,
+      "theory_gain": -1.8369701987210297e-16,
+      "simulated_gain": -3.8501242015518814e-13,
+      "theory_amplitude": 1.8369701987210297e-16,
+      "simulated_rms_ratio": 4.352497333555136e-13,
+      "gain_error": 3.8482872313531605e-13,
+      "amplitude_error": 4.350660363356415e-13
+    },
+    {
+      "phase_deg": 360,
+      "theory_gain": 1.0,
+      "simulated_gain": 0.9999974025894778,
+      "theory_amplitude": 1.0,
+      "simulated_rms_ratio": 0.9999974026078854,
+      "gain_error": 2.5974105222204003e-06,
+      "amplitude_error": 2.5973921146116297e-06
+    }
+  ],
+  "checks_passed": true,
+  "limitations": "No noise, no room channel, no carrier frequency offset; not an acoustic test"
+}

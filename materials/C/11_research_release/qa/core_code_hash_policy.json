@@ -1,0 +1,6 @@
+{
+  "scope": "Python source integrity",
+  "normalization": "CRLF converted to LF for cross-platform Git checkouts",
+  "binary_and_data_hashes": "unchanged exact-byte checks",
+  "modem_entry_point": "common.modem"
+}

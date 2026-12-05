@@ -1,0 +1,24 @@
+{
+  "input_text": "你好，房间！Hello, room!",
+  "recovered_text": "你好，房间！Hello, room!",
+  "payload_bytes": 30,
+  "frame_bits": 272,
+  "fs_hz": 48000,
+  "carrier_hz": 4000,
+  "baud": 50,
+  "duration_s": 5.44,
+  "wav_subtype": "PCM_16",
+  "float_loopback_ok": true,
+  "wav_crc_ok": true,
+  "wav_bit_errors": 0,
+  "single_bit_corruption_rejected": true,
+  "crc": {
+    "poly": "0x07",
+    "init": "0x00",
+    "refin": false,
+    "refout": false,
+    "xorout": "0x00",
+    "covers": "length byte + payload bytes"
+  },
+  "scope": "Offline, synchronized, frame-only PCM16 WAV; no chirp or acoustic transmission"
+}

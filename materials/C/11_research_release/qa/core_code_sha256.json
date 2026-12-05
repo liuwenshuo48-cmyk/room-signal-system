@@ -1,0 +1,9 @@
+{
+  "common/modem.py": "109b8648ec009e29f528b9dfa114ba056b1edae1ab7ab11fffe0b5f07e2a531b",
+  "common/constants.py": "8b80cacdb7ecb2cdf49b53e49631ddf14186bb8d205740c3bbd0104a0269e247",
+  "C_modem/sync.py": "b4091f199073dde63402c6436087f02397df23f49b252840a4435ebdb6cf6ef0",
+  "C_modem/tx.py": "e049936e25e8d4126460f7ee8f8349abd9f4e9f6a25feb551ca5e2c4ce44c259",
+  "C_modem/rx.py": "2a70e3591d0522f2ac8a2d557657b49bb5d5ade5e1f8b45ffae209a2e06ccfdf",
+  "C_modem/record.py": "de920e7df0f0380c52b1cbeea79c8fbce5472340ebece820f7a045d6ec2054ea",
+  "C_modem/field_trials.py": "6410ee3f4c9ab90b234fa2ec752828573b80f992536f5596bb4ae4d8cf883ad1"
+}

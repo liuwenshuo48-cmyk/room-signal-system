@@ -1,0 +1,45 @@
+{
+  "batches": [
+    {
+      "batch": "original",
+      "independent_recordings": 3,
+      "successes": 0,
+      "failures": 3,
+      "payload_bit_errors": null,
+      "payload_bits_compared": 0,
+      "conditional_payload_ber": null,
+      "ber_unavailable_recordings": 3
+    },
+    {
+      "batch": "additional",
+      "independent_recordings": 3,
+      "successes": 0,
+      "failures": 3,
+      "payload_bit_errors": 6,
+      "payload_bits_compared": 48,
+      "conditional_payload_ber": 0.125,
+      "ber_unavailable_recordings": 1
+    },
+    {
+      "batch": "combined",
+      "independent_recordings": 6,
+      "successes": 0,
+      "failures": 6,
+      "payload_bit_errors": 6,
+      "payload_bits_compared": 48,
+      "conditional_payload_ber": 0.125,
+      "ber_unavailable_recordings": 4
+    }
+  ],
+  "original_files": [
+    "1204_C_d20_v1.wav",
+    "1204_C_d20_v2.wav",
+    "1204_C_d20_v3.wav"
+  ],
+  "additional_files": [
+    "1204_C_d20_extra_v1.wav",
+    "1204_C_d20_extra_v2.wav",
+    "1204_C_d20_extra_v3.wav"
+  ],
+  "note": "Same receiver; original baseline and all failed recordings retained"
+}

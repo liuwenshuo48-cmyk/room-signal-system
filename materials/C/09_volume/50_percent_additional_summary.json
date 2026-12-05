@@ -1,0 +1,55 @@
+{
+  "conditions": {
+    "distance_m": 1.0,
+    "volume_percent_estimate": 50,
+    "phone": "iPhone 15 Pro",
+    "room": "宿舍",
+    "text": "OUC"
+  },
+  "batches": [
+    {
+      "batch": "original",
+      "independent_recordings": 3,
+      "crc_and_text_successes": 1,
+      "failures": 2,
+      "observed_success_rate": 0.3333333333333333,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 48,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 1
+    },
+    {
+      "batch": "additional",
+      "independent_recordings": 3,
+      "crc_and_text_successes": 3,
+      "failures": 0,
+      "observed_success_rate": 1.0,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 72,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 0
+    },
+    {
+      "batch": "combined",
+      "independent_recordings": 6,
+      "crc_and_text_successes": 4,
+      "failures": 2,
+      "observed_success_rate": 0.6666666666666666,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 120,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 1
+    }
+  ],
+  "files_original": [
+    "1204_C_d10_v1.wav",
+    "1204_C_d10_v2.wav",
+    "1204_C_d10_v3.wav"
+  ],
+  "files_additional": [
+    "1204_C_d10_vol50_extra_v1.wav",
+    "1204_C_d10_vol50_extra_v2.wav",
+    "1204_C_d10_vol50_extra_v3.wav"
+  ],
+  "note": "Additional batch retained separately; original failed recordings and original baseline tables unchanged"
+}

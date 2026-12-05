@@ -1,0 +1,18 @@
+[
+  {
+    "file": "C_Research_Report_EN.pdf",
+    "pages": 17,
+    "layout_flags": [],
+    "pdf_sha256": "bf85ee5f7fb9e8e43f69576708d251ce7e6a2cae9508e93aba80f6f2e23b74ad",
+    "minimum_text_font_pt": 8.0,
+    "text_characters": 26882
+  },
+  {
+    "file": "C_Research_Report_ZH.pdf",
+    "pages": 16,
+    "layout_flags": [],
+    "pdf_sha256": "14252c82f6ea41236a8ee7a21ba7c17e90b3bd75c85b4b1f44db24b3e84e227f",
+    "minimum_text_font_pt": 8.0,
+    "text_characters": 8034
+  }
+]

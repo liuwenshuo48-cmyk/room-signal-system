@@ -1,0 +1,85 @@
+{
+  "distance": [
+    {
+      "condition": 0.3,
+      "successes": 6,
+      "trials": 6,
+      "success_proportion": 1.0,
+      "ci_low": 0.5407418735600995,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 144,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 0
+    },
+    {
+      "condition": 1.0,
+      "successes": 4,
+      "trials": 6,
+      "success_proportion": 0.6666666666666666,
+      "ci_low": 0.22277809550351219,
+      "ci_high": 0.9567281317072583,
+      "payload_errors": 0,
+      "payload_bits": 120,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 1
+    },
+    {
+      "condition": 2.0,
+      "successes": 0,
+      "trials": 6,
+      "success_proportion": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.4592581264399005,
+      "payload_errors": 6,
+      "payload_bits": 48,
+      "conditional_payload_ber": 0.125,
+      "ber_unavailable_trials": 4
+    }
+  ],
+  "volume": [
+    {
+      "condition": 30,
+      "successes": 3,
+      "trials": 3,
+      "success_proportion": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 72,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 0
+    },
+    {
+      "condition": 50,
+      "successes": 4,
+      "trials": 6,
+      "success_proportion": 0.6666666666666666,
+      "ci_low": 0.22277809550351219,
+      "ci_high": 0.9567281317072583,
+      "payload_errors": 0,
+      "payload_bits": 120,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 1
+    },
+    {
+      "condition": 70,
+      "successes": 3,
+      "trials": 3,
+      "success_proportion": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 72,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 0
+    }
+  ],
+  "provenance": {
+    "uses_all_original_and_additional_trials": true,
+    "selected_three_sample_table_not_used": true,
+    "known_condition_unique_recordings": 24,
+    "unknown_distance_acoustic_recordings": 1,
+    "note": "Overlapping 1 m/50% group appears in both figures; do not count it twice. No acoustic failures excluded."
+  }
+}

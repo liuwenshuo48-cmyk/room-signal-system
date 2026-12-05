@@ -1,0 +1,259 @@
+{
+  "default_language": "en",
+  "paired_language": "zh-CN",
+  "scope": "C only",
+  "document_pairs": [
+    {
+      "english": "C_modem/ANALOG_PLAN.md",
+      "chinese": "C_modem/ANALOG_PLAN.zh-CN.md",
+      "english_sha256": "c5e5677d933f56bc6b8d51d9affc14f93b51d415ac5b80554a9e433f22cfb87a",
+      "chinese_sha256": "26b75ae6139814f64c7b650b81823e2d4bec6e87169f71525b0311c57ae453ff"
+    },
+    {
+      "english": "C_modem/DELIVERY_CHECKLIST.md",
+      "chinese": "C_modem/DELIVERY_CHECKLIST.zh-CN.md",
+      "english_sha256": "a469983a03bf03927177ace205ab7e1bd7633aee507e7dac2a1c47a2d62fbac6",
+      "chinese_sha256": "48129a6b55ebfb84882f84c0705d48da4a4e3b0555a893ce4a9bc3715a29a7c4"
+    },
+    {
+      "english": "C_modem/FIELD_PLAN.md",
+      "chinese": "C_modem/FIELD_PLAN.zh-CN.md",
+      "english_sha256": "e7585e9f68089d0e645aaef6d0a5b437e0badba75f301d0788103bf6ffd010c3",
+      "chinese_sha256": "0a15e95517e0a82b1c318b874be6e47d3c7fefb0568c3e3ae89945dae7ee2907"
+    },
+    {
+      "english": "C_modem/PHASE_PLAN.md",
+      "chinese": "C_modem/PHASE_PLAN.zh-CN.md",
+      "english_sha256": "bfc1f21ab4e2397f6bcb3eefb8e21acde67da275b0b813b8e85e9f9a07d723ff",
+      "chinese_sha256": "d0453c742d353d92a0ef1a97e8dccb171a9393cb7c321f0d0ece297c6177c79f"
+    },
+    {
+      "english": "C_modem/PLAN.md",
+      "chinese": "C_modem/PLAN.zh-CN.md",
+      "english_sha256": "5b443fd43587ac86a495601ade7e65d39e4f5c5be6ed477ff26a562b754ec27e",
+      "chinese_sha256": "b0c23ca9b3c55f6c9d9f810c66537c1a7062616931148cb203edfc187a035c8a"
+    },
+    {
+      "english": "C_modem/PULSE_PLAN.md",
+      "chinese": "C_modem/PULSE_PLAN.zh-CN.md",
+      "english_sha256": "960c65848d994e46188b96fa45d9f4d4b60dc0f0997fa4d3252568c1b49a18a5",
+      "chinese_sha256": "3c62e86e4300785a6ead117db818fe9152b15ef76309c7d5621f7881c4a9567f"
+    },
+    {
+      "english": "C_modem/README.md",
+      "chinese": "C_modem/README.zh-CN.md",
+      "english_sha256": "479e5d0cf80a34d6e30fb5213add9251c95e82a23a57572119c690fe9407e77f",
+      "chinese_sha256": "e35970a177975bbe8a61e0fdd4ea4273a860e7558dd93166c21030cb1d6dc00d"
+    },
+    {
+      "english": "C_modem/RESEARCH_RELEASE_PLAN.md",
+      "chinese": "C_modem/RESEARCH_RELEASE_PLAN.zh-CN.md",
+      "english_sha256": "9c50d234ac43ab87890127e7108f6e18f205ec89103c7ec2df6ded13581652e3",
+      "chinese_sha256": "2aeba0ff3a08d01c6d7b8ad84f07ca907479882ce4e5fd511ab5439945592d46"
+    },
+    {
+      "english": "C_modem/SYNC_PLAN.md",
+      "chinese": "C_modem/SYNC_PLAN.zh-CN.md",
+      "english_sha256": "613a47638b4ce4992722d0706b8e166e3f99686084d461eff91e252deb29f803",
+      "chinese_sha256": "96c5c5f2d68b40041c2cfd4d8d0543a98ab6500746acec168e3df9bdee862204"
+    },
+    {
+      "english": "C_modem/TEXT_PLAN.md",
+      "chinese": "C_modem/TEXT_PLAN.zh-CN.md",
+      "english_sha256": "93af698e95b680039667a18f50eb1f6f55ec2f0ef5343ddacece57203e8e57e8",
+      "chinese_sha256": "1a0fe19dfbd4804729fe93d634b880d1cd5b5bc01162ff2c93850d2a45445a03"
+    },
+    {
+      "english": "C_modem/results/analog_qa/README.md",
+      "chinese": "C_modem/results/analog_qa/README.zh-CN.md",
+      "english_sha256": "014cbf0e9c96ca0f5b0a792dd9e08fc624a2222a0023a7c3783d90d26ee71de1",
+      "chinese_sha256": "f849d01ec21b6b42bfa5b0a1a103ec5f1a3f3bde454f4cd74afafc0569a0bea3"
+    },
+    {
+      "english": "C_modem/results/phase_qa/README.md",
+      "chinese": "C_modem/results/phase_qa/README.zh-CN.md",
+      "english_sha256": "f0f53556af16c850a45174d586d4b6ccb3fdde84e49343e327f5ea1303baff9b",
+      "chinese_sha256": "3fbbefee4721591a0dac78835efd767dedace4fc3c4c556a853239fa742b8cd6"
+    },
+    {
+      "english": "C_modem/results/pulse_qa/README.md",
+      "chinese": "C_modem/results/pulse_qa/README.zh-CN.md",
+      "english_sha256": "70240c5becbccffcc6394a6ac6deb17b78baf65d2210cfdd98cd7d945383190a",
+      "chinese_sha256": "ed9e2b0c25b7c7999a32f004bd5707a9b47d3c4dda62b509bed369c57f6d40c4"
+    },
+    {
+      "english": "materials/C/01_phase/summary.md",
+      "chinese": "materials/C/01_phase/summary.zh-CN.md",
+      "english_sha256": "a0d7f7bf6fe41b0090106828a1c6e7cdb1a6437f935db6c73287bf822a5449d7",
+      "chinese_sha256": "63daff7d3d5047960b2bc2cdf324cc96b9bfe3231dc78c12499541d2e53eb566"
+    },
+    {
+      "english": "materials/C/02_text_loopback/summary.md",
+      "chinese": "materials/C/02_text_loopback/summary.zh-CN.md",
+      "english_sha256": "ac569dacaf1ec00310eceb318acbe195d6df7c53984a4eeaeaf13ecc676acb22",
+      "chinese_sha256": "39a389583fa7de496805de4f4c5aa3f4fb7cdfb68e3230870b6866d6f6f54b95"
+    },
+    {
+      "english": "materials/C/03_sync/summary.md",
+      "chinese": "materials/C/03_sync/summary.zh-CN.md",
+      "english_sha256": "30d46ff788d444ae3bfd291c85bf8a7019bcd91a33808d5abc6c232fd73612ea",
+      "chinese_sha256": "b4781b3b2947d6dfc43d34ab05fb7460501c83404b4668a7263a4b8e9f0ae9ca"
+    },
+    {
+      "english": "materials/C/04_analog/summary.md",
+      "chinese": "materials/C/04_analog/summary.zh-CN.md",
+      "english_sha256": "60113fb608bbfe8990a4971e005b29af71dccca0e1b50a4e4bfad32b6de9d9c3",
+      "chinese_sha256": "badc58298fbb3579dbcca88041170feaa565101aea273c36cba6e242da453d96"
+    },
+    {
+      "english": "materials/C/05_pulse/summary.md",
+      "chinese": "materials/C/05_pulse/summary.zh-CN.md",
+      "english_sha256": "90880639f7dcc8966ce070c6d30ea61c40b4256cc4e725e5de885e9c62c02028",
+      "chinese_sha256": "57441618695b06c72b977c97c3a65ab6b7a5cb1974c04193c0c32139ad08fa59"
+    },
+    {
+      "english": "materials/C/06_tools/README.md",
+      "chinese": "materials/C/06_tools/README.zh-CN.md",
+      "english_sha256": "84eccded8b7ba1d16b0a7de04373e202b4654f16d58c31349767264a1fb9e365",
+      "chinese_sha256": "62e6173f98f51e100a8fcb242d82d8774bd20c949de758bfcaa23bce01f4c169"
+    },
+    {
+      "english": "materials/C/07_acoustic/summary.md",
+      "chinese": "materials/C/07_acoustic/summary.zh-CN.md",
+      "english_sha256": "3044513c1f6b1b7690ff2f19da8083f43891a418d5aaf1bb45bea120638f282a",
+      "chinese_sha256": "bb6e9338743017a0c51afc47bdf2dbd9a7e1666335d4a5cdaf7858baf6975a02"
+    },
+    {
+      "english": "materials/C/08_distance/summary.md",
+      "chinese": "materials/C/08_distance/summary.zh-CN.md",
+      "english_sha256": "e3618a9599d1e4c67bd1f9d641f6ee7854af034558166505b2908cca251ceb3b",
+      "chinese_sha256": "5f34ecf2efc858e85107fd3b37f48d455bb36b98be1eb0b9284f58674e28cfa7"
+    },
+    {
+      "english": "materials/C/09_volume/50_percent_selected_samples.md",
+      "chinese": "materials/C/09_volume/50_percent_selected_samples.zh-CN.md",
+      "english_sha256": "5c6ad0fe26281ad9b14f5b8e8de4e5bd982c7114ea1d83c21e925fa1a1aa6b0c",
+      "chinese_sha256": "7dd8b40ebaf98222078015df467976ca45a59cc5b8cdde0e615f80c4cb8096c5"
+    },
+    {
+      "english": "materials/C/09_volume/summary.md",
+      "chinese": "materials/C/09_volume/summary.zh-CN.md",
+      "english_sha256": "0d4c56d7e50ed0312aae7fa91f52bfb968324b28927658ebb82566bee30f1f25",
+      "chinese_sha256": "9026dbb316480ac19eda2c5182e7fc1fb6fc091d8c019949d68600492f82dffe"
+    },
+    {
+      "english": "materials/C/10_final_figures/summary.md",
+      "chinese": "materials/C/10_final_figures/summary.zh-CN.md",
+      "english_sha256": "b9eb9648f0cc663e95d37c73502082779216a4acfad575fdbdc6371d60f7159d",
+      "chinese_sha256": "5ae43a874e6cd1c0d6b24797ee0f79b632b7a070cad873dee961f0d54c450a43"
+    },
+    {
+      "english": "materials/C/11_research_release/CAPTIONS.md",
+      "chinese": "materials/C/11_research_release/CAPTIONS.zh-CN.md",
+      "english_sha256": "c85b9f2617317f8db6d2107e5aa9fceb189d5d132a91de13aade72fa76880ab2",
+      "chinese_sha256": "5c2628e8261e34d280e6661fcb36aef0c79966c55bce8da11b6019c4b277263e"
+    },
+    {
+      "english": "materials/C/11_research_release/DATA_DICTIONARY.md",
+      "chinese": "materials/C/11_research_release/DATA_DICTIONARY.zh-CN.md",
+      "english_sha256": "14b3976052f1f7e4c32e5c3327cd348e1997effaee34b1bf67552502eaf44a3e",
+      "chinese_sha256": "a69f1eda032a785cea69e376a62af8a3ce7ac6149b3056ed8434cb2036c11540"
+    },
+    {
+      "english": "materials/C/11_research_release/METHODS.md",
+      "chinese": "materials/C/11_research_release/METHODS.zh-CN.md",
+      "english_sha256": "c14c07a0734c20626447176be7e6ab558cd796f51d513b6b272545ac106164d1",
+      "chinese_sha256": "8755429115e2593b6bbd3623e0a1445a5e10db77384511924800ea7587bce69a"
+    },
+    {
+      "english": "materials/C/11_research_release/QA.md",
+      "chinese": "materials/C/11_research_release/QA.zh-CN.md",
+      "english_sha256": "8590379e3995b7e9fe66e90c51afa2bcd6d0b2dab5434d97aab61cc27e073028",
+      "chinese_sha256": "a11dcdcc32a1d687916e00d920d759e0ffba834bdfc78741bcbad5719858bbf2"
+    },
+    {
+      "english": "materials/C/11_research_release/README.md",
+      "chinese": "materials/C/11_research_release/README.zh-CN.md",
+      "english_sha256": "23903a80e6e211ebd4f986ae12cbb6d5d4e57ca5e16b6bd07812975e10ee5cb5",
+      "chinese_sha256": "4c12343484ab71780432817442ad98e6c573a2139e857487d2b4f9d0b18ed648"
+    },
+    {
+      "english": "materials/C/11_research_release/REPORT.md",
+      "chinese": "materials/C/11_research_release/REPORT.zh-CN.md",
+      "english_sha256": "1a0af0aa16e460324aff40816ca9381222b032922215d647c6897806734b58b1",
+      "chinese_sha256": "8217a2aff4f02f59021f9d64542721f21c618766d3158a9d0c737331396bf860"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig01_modulation.md",
+      "chinese": "materials/C/11_research_release/captions/Fig01_modulation.zh-CN.md",
+      "english_sha256": "21253d3bc342bfa3480994a51842cc0985ef543f9792805b0c249830fea9dd7b",
+      "chinese_sha256": "fb0823c90b50fa7e151e3f1ca9cb4d70f33e2c1c713be260b18e41de7e2780b9"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig02_phase.md",
+      "chinese": "materials/C/11_research_release/captions/Fig02_phase.zh-CN.md",
+      "english_sha256": "4293954a259a3da5d0c6694bf8b36caf979fbbab186b849bcbd40243831783b7",
+      "chinese_sha256": "f1520f3eadabe17b97f086b7ff36d136fa045c5e5275b1ac4c16c9d174574fb0"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig03_frequency_offset.md",
+      "chinese": "materials/C/11_research_release/captions/Fig03_frequency_offset.zh-CN.md",
+      "english_sha256": "2e7c90c9efa9d16cf5502d81b132294c0db505b9b1e6b7f4d437ed271f2e2e96",
+      "chinese_sha256": "4f6d44c2909b677f9be88e32173b623eb0beb2fd1ce576cfeb09bcd343a749b9"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig04_pulse_shaping.md",
+      "chinese": "materials/C/11_research_release/captions/Fig04_pulse_shaping.zh-CN.md",
+      "english_sha256": "dfb0261553e01c2ab38bfc84283fab248bff4db767f9811926e9ceb89c259ce6",
+      "chinese_sha256": "89cc06e24aaf11f1d91ed44364a8d73d028a1e041e576bd65708340a2010da8e"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig05_acoustic_performance.md",
+      "chinese": "materials/C/11_research_release/captions/Fig05_acoustic_performance.zh-CN.md",
+      "english_sha256": "f049094e74eb273ca1697d6fca22c6fa0a24d611762e95dddeb51bf6e9a1f287",
+      "chinese_sha256": "23ebf7322125743ba83762b874270c8930065bd1f57278bfc181080e45004137"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig06_batches_and_failures.md",
+      "chinese": "materials/C/11_research_release/captions/Fig06_batches_and_failures.zh-CN.md",
+      "english_sha256": "bccdf211da09cdcb145af70fc4d28e2748c76b5e0403311ad500852c135ea9cd",
+      "chinese_sha256": "ada072025c1ac582f2ad7be243207392068c437baa6712b62eeab8ef1184b419"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/Fig07_successful_capture.md",
+      "chinese": "materials/C/11_research_release/captions/Fig07_successful_capture.zh-CN.md",
+      "english_sha256": "93188bbff3acfcfb76aac83f19b27bd91a11128e315c30a9666c9d52de1b41fa",
+      "chinese_sha256": "b6e0774eef43c18dbc4beb710096efc959b8de5d1de74b059c1ce771d8add757"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/FigS1_two_tone_phase.md",
+      "chinese": "materials/C/11_research_release/captions/FigS1_two_tone_phase.zh-CN.md",
+      "english_sha256": "981cec39482f7f298fccf49bc9063f5641e1a25a6669a7a66241be00ba4038fc",
+      "chinese_sha256": "bccba4d8e6264170a4ac89b36b5e02d20ffcff9eec2a16c2d859af465f98a0a0"
+    },
+    {
+      "english": "materials/C/11_research_release/captions/FigS2_preamble_quality.md",
+      "chinese": "materials/C/11_research_release/captions/FigS2_preamble_quality.zh-CN.md",
+      "english_sha256": "9bca13f98f3be7ea8e31b9f85db3c4d4923ea5e73fda1b2e7f9b7db21ef25e0e",
+      "chinese_sha256": "98f8cd1ccf2a7241f79d426c59cbc8aa39b7e6fba599ca9ed40638d632f80f69"
+    },
+    {
+      "english": "materials/C/11_research_release/data/README.md",
+      "chinese": "materials/C/11_research_release/data/README.zh-CN.md",
+      "english_sha256": "79a981721fad13c11a6b97cf3c70c91f6e8c6bdd3426570bbc68f482ba0b6fab",
+      "chinese_sha256": "b63daa9daf09e2636940b5a3c55a198be6dd1838c4b1838ca51b28e998cc3b73"
+    },
+    {
+      "english": "materials/C/11_research_release/qa/README.md",
+      "chinese": "materials/C/11_research_release/qa/README.zh-CN.md",
+      "english_sha256": "076090209464ebb2ca9708a79801b0778de9a4139596af490be513b9c8379c8f",
+      "chinese_sha256": "48d48c6ea2ea2620a3527fe4ffc28a317756b7f177fabf22ab37d75d819afdb2"
+    }
+  ],
+  "untranslated_evidence_files": [
+    "materials/C/02_text_loopback/demo_recovered.txt",
+    "materials/C/03_sync/recovered_text.txt",
+    "materials/C/03_sync/received_text.txt"
+  ],
+  "explanation": "These text files are literal decoded payload evidence, not prose; code and machine metadata are preserved. Team-root and other-member files are outside scope."
+}

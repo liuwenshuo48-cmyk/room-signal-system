@@ -1,0 +1,73 @@
+{
+  "batches": [
+    {
+      "batch": "original",
+      "independent_recordings": 3,
+      "successes": 3,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 72,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 0
+    },
+    {
+      "batch": "additional",
+      "independent_recordings": 3,
+      "successes": 3,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 72,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 0
+    },
+    {
+      "batch": "combined",
+      "independent_recordings": 6,
+      "successes": 6,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 144,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_recordings": 0
+    }
+  ],
+  "recording_quality": [
+    {
+      "recording": "1204_C_d03_extra_v1.wav",
+      "packet_interval_s": [
+        4.006125,
+        5.526125
+      ],
+      "packet_peak": 0.822967529296875,
+      "near_full_scale_samples_whole_recording": 0,
+      "near_full_scale_samples_in_packet": 0,
+      "near_full_scale_time_range_s": null
+    },
+    {
+      "recording": "1204_C_d03_extra_v2.wav",
+      "packet_interval_s": [
+        4.810895833333333,
+        6.330895833333333
+      ],
+      "packet_peak": 1.0,
+      "near_full_scale_samples_whole_recording": 188,
+      "near_full_scale_samples_in_packet": 188,
+      "near_full_scale_time_range_s": [
+        4.837104166666666,
+        4.904375
+      ]
+    },
+    {
+      "recording": "1204_C_d03_extra_v3.wav",
+      "packet_interval_s": [
+        4.931041666666666,
+        6.451041666666667
+      ],
+      "packet_peak": 1.0,
+      "near_full_scale_samples_whole_recording": 17,
+      "near_full_scale_samples_in_packet": 17,
+      "near_full_scale_time_range_s": [
+        4.9780625,
+        5.018958333333333
+      ]
+    }
+  ],
+  "note": "Original and additional recordings retained separately; receiver unchanged"
+}

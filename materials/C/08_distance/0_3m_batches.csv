@@ -1,0 +1,4 @@
+batch,independent_recordings,successes,payload_bit_errors,payload_bits_compared,conditional_payload_ber,ber_unavailable_recordings
+original,3,3,0,72,0.0,0
+additional,3,3,0,72,0.0,0
+combined,6,6,0,144,0.0,0

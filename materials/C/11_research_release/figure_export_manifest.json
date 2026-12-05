@@ -1,0 +1,290 @@
+{
+  "en/paper/Fig01_modulation": {
+    "description": "Time-domain modulation and two-sided abs(FFT)/N spectrum; integer-period input.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig02_phase": {
+    "description": "Actual offline-filtered steady-state waveforms and four measured gains, compared with the cosine model.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig03_frequency_offset": {
+    "description": "Three predeclared offsets. Signed gain, not the nonnegative envelope repetition rate; all metrics use the same 1–3 s interval.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig04_pulse_shaping": {
+    "description": "One-symbol Hann convolution; all PSD frequencies used for metrics. r99 is half of the reported symmetric 99% bandwidth.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig05_acoustic_performance": {
+    "description": "All known-condition repeats; 1 m/50% six recordings are shared by panels, not independent extra data.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig06_batches_and_failures": {
+    "description": "Five conditions partition all 24 known-condition recordings. Invalid frame includes CRC or length failure after acquisition.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/Fig07_successful_capture": {
+    "description": "Representative successful recording is explicitly selected. Scores use sync-based phase and normalization; reference is for post-decoding visualization only.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/FigS1_two_tone_phase": {
+    "description": "All 73 phase points are retained. Circles show measured gain; squares show measured RMS ratio.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/paper/FigS2_preamble_quality": {
+    "description": "Windows centered on the first near-full-scale sample where present, otherwise 0.07 s into the preamble; illustrative only, not random sample selection.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig01_modulation": {
+    "description": "Time-domain modulation and two-sided abs(FFT)/N spectrum; integer-period input.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig02_phase": {
+    "description": "Actual offline-filtered steady-state waveforms and four measured gains, compared with the cosine model.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig03_frequency_offset": {
+    "description": "Three predeclared offsets. Signed gain, not the nonnegative envelope repetition rate; all metrics use the same 1–3 s interval.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig04_pulse_shaping": {
+    "description": "One-symbol Hann convolution; all PSD frequencies used for metrics. r99 is half of the reported symmetric 99% bandwidth.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig05_acoustic_performance": {
+    "description": "All known-condition repeats; 1 m/50% six recordings are shared by panels, not independent extra data.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig06_batches_and_failures": {
+    "description": "Five conditions partition all 24 known-condition recordings. Invalid frame includes CRC or length failure after acquisition.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/Fig07_successful_capture": {
+    "description": "Representative successful recording is explicitly selected. Scores use sync-based phase and normalization; reference is for post-decoding visualization only.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/FigS1_two_tone_phase": {
+    "description": "All 73 phase points are retained. Circles show measured gain; squares show measured RMS ratio.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "en/presentation/FigS2_preamble_quality": {
+    "description": "Windows centered on the first near-full-scale sample where present, otherwise 0.07 s into the preamble; illustrative only, not random sample selection.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "en",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig01_modulation": {
+    "description": "Time-domain modulation and two-sided abs(FFT)/N spectrum; integer-period input.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig02_phase": {
+    "description": "Actual offline-filtered steady-state waveforms and four measured gains, compared with the cosine model.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig03_frequency_offset": {
+    "description": "Three predeclared offsets. Signed gain, not the nonnegative envelope repetition rate; all metrics use the same 1–3 s interval.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig04_pulse_shaping": {
+    "description": "One-symbol Hann convolution; all PSD frequencies used for metrics. r99 is half of the reported symmetric 99% bandwidth.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig05_acoustic_performance": {
+    "description": "All known-condition repeats; 1 m/50% six recordings are shared by panels, not independent extra data.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig06_batches_and_failures": {
+    "description": "Five conditions partition all 24 known-condition recordings. Invalid frame includes CRC or length failure after acquisition.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/Fig07_successful_capture": {
+    "description": "Representative successful recording is explicitly selected. Scores use sync-based phase and normalization; reference is for post-decoding visualization only.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/FigS1_two_tone_phase": {
+    "description": "All 73 phase points are retained. Circles show measured gain; squares show measured RMS ratio.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/paper/FigS2_preamble_quality": {
+    "description": "Windows centered on the first near-full-scale sample where present, otherwise 0.07 s into the preamble; illustrative only, not random sample selection.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "paper",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig01_modulation": {
+    "description": "Time-domain modulation and two-sided abs(FFT)/N spectrum; integer-period input.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig02_phase": {
+    "description": "Actual offline-filtered steady-state waveforms and four measured gains, compared with the cosine model.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig03_frequency_offset": {
+    "description": "Three predeclared offsets. Signed gain, not the nonnegative envelope repetition rate; all metrics use the same 1–3 s interval.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig04_pulse_shaping": {
+    "description": "One-symbol Hann convolution; all PSD frequencies used for metrics. r99 is half of the reported symmetric 99% bandwidth.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig05_acoustic_performance": {
+    "description": "All known-condition repeats; 1 m/50% six recordings are shared by panels, not independent extra data.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig06_batches_and_failures": {
+    "description": "Five conditions partition all 24 known-condition recordings. Invalid frame includes CRC or length failure after acquisition.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/Fig07_successful_capture": {
+    "description": "Representative successful recording is explicitly selected. Scores use sync-based phase and normalization; reference is for post-decoding visualization only.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/FigS1_two_tone_phase": {
+    "description": "All 73 phase points are retained. Circles show measured gain; squares show measured RMS ratio.",
+    "panels": 2,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  },
+  "zh-CN/presentation/FigS2_preamble_quality": {
+    "description": "Windows centered on the first near-full-scale sample where present, otherwise 0.07 s into the preamble; illustrative only, not random sample selection.",
+    "panels": 3,
+    "paper_width_mm": 182.88,
+    "language": "zh-CN",
+    "mode": "presentation",
+    "alignment_gate_enabled": true
+  }
+}

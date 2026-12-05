@@ -1,0 +1,437 @@
+{
+  "checks": [
+    {
+      "pdf": "en\\paper\\Fig01_modulation.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "f648329402408fba4fe90e83f426a9ed370f2deae0fbd1959f3691f87a9d4571"
+    },
+    {
+      "pdf": "en\\paper\\Fig01_modulation.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "f648329402408fba4fe90e83f426a9ed370f2deae0fbd1959f3691f87a9d4571"
+    },
+    {
+      "pdf": "en\\paper\\Fig02_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "a322c287b7270a458e11add04e1d61b897f7bbfc6c8285ffc3598801748b1ad5"
+    },
+    {
+      "pdf": "en\\paper\\Fig02_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "a322c287b7270a458e11add04e1d61b897f7bbfc6c8285ffc3598801748b1ad5"
+    },
+    {
+      "pdf": "en\\paper\\Fig03_frequency_offset.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "1637ced9de82d891297aa506d2c191f3884be41eb0e1bf19807d76e579820438"
+    },
+    {
+      "pdf": "en\\paper\\Fig03_frequency_offset.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "1637ced9de82d891297aa506d2c191f3884be41eb0e1bf19807d76e579820438"
+    },
+    {
+      "pdf": "en\\paper\\Fig04_pulse_shaping.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "787cb3932588b3d671f446bfb40b9b979462ee1f4580338965417594e59f749c"
+    },
+    {
+      "pdf": "en\\paper\\Fig04_pulse_shaping.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "787cb3932588b3d671f446bfb40b9b979462ee1f4580338965417594e59f749c"
+    },
+    {
+      "pdf": "en\\paper\\Fig05_acoustic_performance.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "095805b83c9562e4ab369124e38d3a3f88013ded02add226dd856e23dcd1374e"
+    },
+    {
+      "pdf": "en\\paper\\Fig05_acoustic_performance.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "095805b83c9562e4ab369124e38d3a3f88013ded02add226dd856e23dcd1374e"
+    },
+    {
+      "pdf": "en\\paper\\Fig06_batches_and_failures.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "78d143a0b049dd212bd5cd3f81a4348983f8e0f7a683f482734b829ee5f04a01"
+    },
+    {
+      "pdf": "en\\paper\\Fig06_batches_and_failures.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "78d143a0b049dd212bd5cd3f81a4348983f8e0f7a683f482734b829ee5f04a01"
+    },
+    {
+      "pdf": "en\\paper\\Fig07_successful_capture.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "439e3a8b60bd5d30124a71d78c5eef05f65b5b45d51efafaa22e3270e4283cb8"
+    },
+    {
+      "pdf": "en\\paper\\Fig07_successful_capture.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "439e3a8b60bd5d30124a71d78c5eef05f65b5b45d51efafaa22e3270e4283cb8"
+    },
+    {
+      "pdf": "en\\paper\\FigS1_two_tone_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "48180407d42abfe4ca9cff3840492775fd7dd14712e814e4689e6a6ec4a2492d"
+    },
+    {
+      "pdf": "en\\paper\\FigS1_two_tone_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "48180407d42abfe4ca9cff3840492775fd7dd14712e814e4689e6a6ec4a2492d"
+    },
+    {
+      "pdf": "en\\paper\\FigS2_preamble_quality.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "bb2bad5108bb800dc6cf2e8a31f698973809821f63a0cdca195a32735fe9af7b"
+    },
+    {
+      "pdf": "en\\paper\\FigS2_preamble_quality.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "bb2bad5108bb800dc6cf2e8a31f698973809821f63a0cdca195a32735fe9af7b"
+    },
+    {
+      "pdf": "en\\presentation\\Fig01_modulation.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "4331ea53fd70afc7d313846f2e4184ab18836bb75337445fb7347bcbde3f22cb"
+    },
+    {
+      "pdf": "en\\presentation\\Fig01_modulation.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "4331ea53fd70afc7d313846f2e4184ab18836bb75337445fb7347bcbde3f22cb"
+    },
+    {
+      "pdf": "en\\presentation\\Fig02_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "c837e0ee4b3700dddd69e09f447aaa484111bbad8aeb800bfe6abf2fbda7fe3b"
+    },
+    {
+      "pdf": "en\\presentation\\Fig02_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "c837e0ee4b3700dddd69e09f447aaa484111bbad8aeb800bfe6abf2fbda7fe3b"
+    },
+    {
+      "pdf": "en\\presentation\\Fig03_frequency_offset.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "f4e50431ca5b1ad151cdffafb61d52fd9e9c8bd81890cd98736c2dde6ecf806f"
+    },
+    {
+      "pdf": "en\\presentation\\Fig03_frequency_offset.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "f4e50431ca5b1ad151cdffafb61d52fd9e9c8bd81890cd98736c2dde6ecf806f"
+    },
+    {
+      "pdf": "en\\presentation\\Fig04_pulse_shaping.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "bbe6e77fce7c5e2a01fe15d4925752fb32d6df6e755fcb674c22ec8a6145fcd1"
+    },
+    {
+      "pdf": "en\\presentation\\Fig04_pulse_shaping.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "bbe6e77fce7c5e2a01fe15d4925752fb32d6df6e755fcb674c22ec8a6145fcd1"
+    },
+    {
+      "pdf": "en\\presentation\\Fig05_acoustic_performance.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "4945809f2b19c83b8935487c1391800bf7fa15806c8c38443984634e5127b60f"
+    },
+    {
+      "pdf": "en\\presentation\\Fig05_acoustic_performance.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "4945809f2b19c83b8935487c1391800bf7fa15806c8c38443984634e5127b60f"
+    },
+    {
+      "pdf": "en\\presentation\\Fig06_batches_and_failures.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "e4cd14eaa14a949ec6dadb8748b2b280a27d363ea9c328c8c2ee406ace542d86"
+    },
+    {
+      "pdf": "en\\presentation\\Fig06_batches_and_failures.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "e4cd14eaa14a949ec6dadb8748b2b280a27d363ea9c328c8c2ee406ace542d86"
+    },
+    {
+      "pdf": "en\\presentation\\Fig07_successful_capture.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "b0aaca4c5b880f6da3838d2252b10e200a275f560b788dd2b4bc3594d6e430c6"
+    },
+    {
+      "pdf": "en\\presentation\\Fig07_successful_capture.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "b0aaca4c5b880f6da3838d2252b10e200a275f560b788dd2b4bc3594d6e430c6"
+    },
+    {
+      "pdf": "en\\presentation\\FigS1_two_tone_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "77cdd2b9f5579bb21788188b8498ea270add4222a0bd1afb392ac6cfd13d7ee9"
+    },
+    {
+      "pdf": "en\\presentation\\FigS1_two_tone_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "77cdd2b9f5579bb21788188b8498ea270add4222a0bd1afb392ac6cfd13d7ee9"
+    },
+    {
+      "pdf": "en\\presentation\\FigS2_preamble_quality.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "e7a51ac0f758d33da1fcd8b0ac4dbca0a57862716115a0718c21e6b8dd58452e"
+    },
+    {
+      "pdf": "en\\presentation\\FigS2_preamble_quality.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "e7a51ac0f758d33da1fcd8b0ac4dbca0a57862716115a0718c21e6b8dd58452e"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig01_modulation.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "37d0d1ab8725c5ada389facbf6c582ef3c96069cda7c8393881827fba5fcb048"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig01_modulation.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "37d0d1ab8725c5ada389facbf6c582ef3c96069cda7c8393881827fba5fcb048"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig02_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "8a668d76258c83132e2a1911c32ae7df6c56716896cc1c58dcab10bb7f41dbf0"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig02_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "8a668d76258c83132e2a1911c32ae7df6c56716896cc1c58dcab10bb7f41dbf0"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig03_frequency_offset.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "643fd0b6695123ebac69ee034dd666534f24d567151166b27a89b145e68c3823"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig03_frequency_offset.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "643fd0b6695123ebac69ee034dd666534f24d567151166b27a89b145e68c3823"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig04_pulse_shaping.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "f1306b3157c16319164e1c0be181490687d2049204cf5409a95ca35cf7390ff7"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig04_pulse_shaping.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "f1306b3157c16319164e1c0be181490687d2049204cf5409a95ca35cf7390ff7"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig05_acoustic_performance.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "efae82da42b5791a1859c05b0563216f20146b44a1310b7d6907c16f0d3acbbd"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig05_acoustic_performance.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "efae82da42b5791a1859c05b0563216f20146b44a1310b7d6907c16f0d3acbbd"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig06_batches_and_failures.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "c23a0c81a4ab90a55215281d08f04ac6b82c4de21d55ea89f42e84f225053d9a"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig06_batches_and_failures.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "c23a0c81a4ab90a55215281d08f04ac6b82c4de21d55ea89f42e84f225053d9a"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig07_successful_capture.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "fdc61e869435801ef70179f2407581cf266c75e980d191278915eb55cd823ea3"
+    },
+    {
+      "pdf": "zh-CN\\paper\\Fig07_successful_capture.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "fdc61e869435801ef70179f2407581cf266c75e980d191278915eb55cd823ea3"
+    },
+    {
+      "pdf": "zh-CN\\paper\\FigS1_two_tone_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "12ac565327935422dbc3813550f49d6d40f70cf18835b523a7fa2a45619ef74e"
+    },
+    {
+      "pdf": "zh-CN\\paper\\FigS1_two_tone_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "12ac565327935422dbc3813550f49d6d40f70cf18835b523a7fa2a45619ef74e"
+    },
+    {
+      "pdf": "zh-CN\\paper\\FigS2_preamble_quality.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "87fc38b8d318c72e6da77a60d278e955ea77e5fcbf41f6b2010060a9684b13e9"
+    },
+    {
+      "pdf": "zh-CN\\paper\\FigS2_preamble_quality.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "87fc38b8d318c72e6da77a60d278e955ea77e5fcbf41f6b2010060a9684b13e9"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig01_modulation.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "1ebdfa3cb15ad88af204fa1f9c49976c4693aa668744682600792363e4463154"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig01_modulation.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "1ebdfa3cb15ad88af204fa1f9c49976c4693aa668744682600792363e4463154"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig02_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "d79fbb2e0bab85d5759ff9153e6fa358e18ac5c2cf7fd310397bc1c1c32a9f7b"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig02_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "d79fbb2e0bab85d5759ff9153e6fa358e18ac5c2cf7fd310397bc1c1c32a9f7b"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig03_frequency_offset.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "40226419a9952384a43773861cfccdea776e593696737c6e3295ce24b6373d21"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig03_frequency_offset.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "40226419a9952384a43773861cfccdea776e593696737c6e3295ce24b6373d21"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig04_pulse_shaping.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "3676add99b145244b39b9fd7ae9ecd420a3600f0c68e934a82d3181cb9601259"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig04_pulse_shaping.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "3676add99b145244b39b9fd7ae9ecd420a3600f0c68e934a82d3181cb9601259"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig05_acoustic_performance.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "be76b7d95b63d81c2e260e79c6e5b9fb75158eaa4e6cc8a098d17a8b9cc931a8"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig05_acoustic_performance.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "be76b7d95b63d81c2e260e79c6e5b9fb75158eaa4e6cc8a098d17a8b9cc931a8"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig06_batches_and_failures.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "f062ab8a17092fd93038773b4265a6c463ee78c51ca5e01e0c02879db148b748"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig06_batches_and_failures.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "f062ab8a17092fd93038773b4265a6c463ee78c51ca5e01e0c02879db148b748"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig07_successful_capture.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "fa94d567b32614f93ff0ef1df5f525c6c1cf48b3ae81088814d88f23f683a57c"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\Fig07_successful_capture.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "fa94d567b32614f93ff0ef1df5f525c6c1cf48b3ae81088814d88f23f683a57c"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\FigS1_two_tone_phase.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "43199559e2f23931bdc99efea94bfae89a197120c8c58f615522836a7a9dfe87"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\FigS1_two_tone_phase.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "43199559e2f23931bdc99efea94bfae89a197120c8c58f615522836a7a9dfe87"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\FigS2_preamble_quality.pdf",
+      "check": "text",
+      "returncode": 0,
+      "pdf_sha256": "2da4e4a8c22e4b0fd20bcd5e92cd5339008d0e97a62ae9e942362d7baf7ea719"
+    },
+    {
+      "pdf": "zh-CN\\presentation\\FigS2_preamble_quality.pdf",
+      "check": "collision",
+      "returncode": 0,
+      "pdf_sha256": "2da4e4a8c22e4b0fd20bcd5e92cd5339008d0e97a62ae9e942362d7baf7ea719"
+    }
+  ],
+  "failures": []
+}

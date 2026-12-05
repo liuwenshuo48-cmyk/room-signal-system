@@ -1,0 +1,15 @@
+{
+  "schema": "C_tx_v1",
+  "transmission_id": "1204_C_OUC_v1",
+  "text": "OUC",
+  "payload_bytes": 3,
+  "fs_hz": 48000,
+  "carrier_hz": 4000,
+  "baud": 50,
+  "duration_s": 2.12,
+  "wav": "E:\\信号与系统\\room-signal-system\\materials\\C\\06_tools\\tx\\1204_C_OUC_v1.wav",
+  "wav_sha256": "57bd4b807ae2c3a73ad384d11ee4f3db0c38c2c93f3fc66208bdcafc8cb22ea2",
+  "amplitude": 0.8,
+  "outer_silence_each_s": 0.3,
+  "note": "Rectangular BPSK with chirp; no acoustic success claimed"
+}

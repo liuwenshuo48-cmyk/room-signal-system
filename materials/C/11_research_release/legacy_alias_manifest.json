@@ -1,0 +1,434 @@
+[
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/FigS1_two_tone_phase.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/FigS1_two_tone_phase.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/FigS1_two_tone_phase.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/FigS1_two_tone_phase.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/FigS1_two_tone_phase.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/01_signal_recovery.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/FigS1_two_tone_phase.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/FigS1_two_tone_phase.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/FigS1_two_tone_phase.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/FigS1_two_tone_phase.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/FigS1_two_tone_phase.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/FigS1_two_tone_phase.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/01_phase/02_phase_response.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/FigS1_two_tone_phase.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig01_modulation.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig01_modulation.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig01_modulation.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig01_modulation.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig01_modulation.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/01_time_domain.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig01_modulation.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig01_modulation.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig01_modulation.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig01_modulation.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig01_modulation.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig01_modulation.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/02_frequency_shift.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig01_modulation.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig02_phase.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig02_phase.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig02_phase.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig02_phase.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig02_phase.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/03_phase_440.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig02_phase.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig03_frequency_offset.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig03_frequency_offset.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/04_beat_1_hz.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig03_frequency_offset.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig03_frequency_offset.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/05_beat_5_hz.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig03_frequency_offset.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig03_frequency_offset.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig03_frequency_offset.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/04_analog/06_beat_20_hz.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig03_frequency_offset.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig04_pulse_shaping.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig04_pulse_shaping.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig04_pulse_shaping.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig04_pulse_shaping.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig04_pulse_shaping.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/01_baseband_comparison.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig04_pulse_shaping.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig04_pulse_shaping.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig04_pulse_shaping.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig04_pulse_shaping.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig04_pulse_shaping.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig04_pulse_shaping.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/05_pulse/02_spectrum_comparison.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig04_pulse_shaping.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig05_acoustic_performance.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig05_acoustic_performance.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig05_acoustic_performance.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig05_acoustic_performance.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig05_acoustic_performance.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/01_distance_success.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig05_acoustic_performance.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.png",
+    "canonical": "materials/C/11_research_release/figures/en/presentation/Fig05_acoustic_performance.png",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.pdf",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig05_acoustic_performance.pdf",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.svg",
+    "canonical": "materials/C/11_research_release/figures/en/paper/Fig05_acoustic_performance.svg",
+    "language": "en",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.zh-CN.png",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/presentation/Fig05_acoustic_performance.png",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.zh-CN.pdf",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig05_acoustic_performance.pdf",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  },
+  {
+    "alias": "materials/C/10_final_figures/02_volume_success.zh-CN.svg",
+    "canonical": "materials/C/11_research_release/figures/zh-CN/paper/Fig05_acoustic_performance.svg",
+    "language": "zh-CN",
+    "expanded_composite_figure": true
+  }
+]

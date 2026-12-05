@@ -1,0 +1,6 @@
+distance_m,volume_percent,n,success,synchronization_failure,invalid_frame
+0.3,50,6,6,0,0
+1,30,3,3,0,0
+1,50,6,4,1,1
+1,70,3,3,0,0
+2,50,6,0,4,2

@@ -1,0 +1,8 @@
+{
+  "seed": 20261204,
+  "fs_hz": 48000,
+  "cases": 32,
+  "total_bits": 32768,
+  "total_errors": 0,
+  "scope": "Noiseless software loopback; perfect timing and carrier phase; no acoustic test"
+}

@@ -1,0 +1,5 @@
+English (default) | [简体中文](Fig04_pulse_shaping.zh-CN.md)
+
+# Time smoothing and the distribution of spectral power
+
+Panel a shows the first 12 symbols of the same fixed-seed 512-bit sequence. A unit-sum, one-symbol-wide Hann kernel smooths the rectangular baseband using edge padding and centered extraction. Panel b uses identical Welch settings and independently unit-total-power-normalized one-sided PSDs. Dotted boundaries mark the predeclared fc±150 Hz interval. Panel c integrates all spectral bins within symmetric carrier-centered bands; the half-widths needed for 99% power are 516 and 38 Hz, corresponding to full widths 1032 and 76 Hz. Positive radii are shown on a logarithmic display axis; radius zero is not part of that log display, not excluded from power metrics. Relative out-of-band fractions are 3.37452% and 0.0000626794%, a 47.31 dB ratio. The PSD display floor is -120 dB/Hz only. The experiment uses one sequence, not multiple independent seed replicates. All 32 aligned/noiseless compatibility cases decoded without error; room-channel benefit is not established.

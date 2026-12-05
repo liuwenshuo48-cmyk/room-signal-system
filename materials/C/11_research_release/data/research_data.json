@@ -1,0 +1,328 @@
+{
+  "recordings_total": 25,
+  "known_condition_recordings": 24,
+  "unknown_distance_recordings": 1,
+  "uses_all_original_and_additional_trials": true,
+  "distance_groups": [
+    {
+      "condition": 0.3,
+      "n": 6,
+      "k": 6,
+      "p": 1.0,
+      "ci_low": 0.5407418735600995,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 144,
+      "ber_unavailable": 0
+    },
+    {
+      "condition": 1.0,
+      "n": 6,
+      "k": 4,
+      "p": 0.6666666666666666,
+      "ci_low": 0.22277809550351219,
+      "ci_high": 0.9567281317072583,
+      "payload_errors": 0,
+      "payload_bits": 120,
+      "ber_unavailable": 1
+    },
+    {
+      "condition": 2.0,
+      "n": 6,
+      "k": 0,
+      "p": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.4592581264399005,
+      "payload_errors": 6,
+      "payload_bits": 48,
+      "ber_unavailable": 4
+    }
+  ],
+  "volume_groups": [
+    {
+      "condition": 30,
+      "n": 3,
+      "k": 3,
+      "p": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 72,
+      "ber_unavailable": 0
+    },
+    {
+      "condition": 50,
+      "n": 6,
+      "k": 4,
+      "p": 0.6666666666666666,
+      "ci_low": 0.22277809550351219,
+      "ci_high": 0.9567281317072583,
+      "payload_errors": 0,
+      "payload_bits": 120,
+      "ber_unavailable": 1
+    },
+    {
+      "condition": 70,
+      "n": 3,
+      "k": 3,
+      "p": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0,
+      "payload_errors": 0,
+      "payload_bits": 72,
+      "ber_unavailable": 0
+    }
+  ],
+  "batches": [
+    {
+      "distance_m": 0.3,
+      "batch": "original",
+      "n": 3,
+      "k": 3,
+      "p": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0
+    },
+    {
+      "distance_m": 0.3,
+      "batch": "additional",
+      "n": 3,
+      "k": 3,
+      "p": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0
+    },
+    {
+      "distance_m": 1,
+      "batch": "original",
+      "n": 3,
+      "k": 1,
+      "p": 0.3333333333333333,
+      "ci_low": 0.008403758659612647,
+      "ci_high": 0.9057006759497537
+    },
+    {
+      "distance_m": 1,
+      "batch": "additional",
+      "n": 3,
+      "k": 3,
+      "p": 1.0,
+      "ci_low": 0.2924017738212867,
+      "ci_high": 1.0
+    },
+    {
+      "distance_m": 2,
+      "batch": "original",
+      "n": 3,
+      "k": 0,
+      "p": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.7075982261787133
+    },
+    {
+      "distance_m": 2,
+      "batch": "additional",
+      "n": 3,
+      "k": 0,
+      "p": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.7075982261787133
+    }
+  ],
+  "failure_groups": [
+    {
+      "distance_m": 0.3,
+      "volume_percent": 50,
+      "n": 6,
+      "success": 6,
+      "synchronization_failure": 0,
+      "invalid_frame": 0
+    },
+    {
+      "distance_m": 1,
+      "volume_percent": 30,
+      "n": 3,
+      "success": 3,
+      "synchronization_failure": 0,
+      "invalid_frame": 0
+    },
+    {
+      "distance_m": 1,
+      "volume_percent": 50,
+      "n": 6,
+      "success": 4,
+      "synchronization_failure": 1,
+      "invalid_frame": 1
+    },
+    {
+      "distance_m": 1,
+      "volume_percent": 70,
+      "n": 3,
+      "success": 3,
+      "synchronization_failure": 0,
+      "invalid_frame": 0
+    },
+    {
+      "distance_m": 2,
+      "volume_percent": 50,
+      "n": 6,
+      "success": 0,
+      "synchronization_failure": 4,
+      "invalid_frame": 2
+    }
+  ],
+  "statistics": "Nominal 95% exact binomial intervals; independent equal-rate Bernoulli assumption; nonrandomized recording batches",
+  "analog": {
+    "experiment": "Deterministic 440 Hz DSB-SC simulation",
+    "fs_hz": 48000,
+    "message_hz": 440.0,
+    "message_amplitude": 0.8,
+    "carrier_hz": 4000,
+    "duration_s": 4.0,
+    "excluded_edges_s_each": 1.0,
+    "evaluated_samples": 96000,
+    "lowpass_hz": 1200.0,
+    "envelope_lowpass_hz": 100.0,
+    "filter_order": 6,
+    "method": "Butterworth SOS forward-backward offline filtering",
+    "spectrum_normalization": "two-sided abs(FFT)/N; no window; integer-period input",
+    "mixer_gain": 2,
+    "phase_results": [
+      {
+        "phase_deg": 0,
+        "theory_gain": 1.0,
+        "simulated_gain": 0.9999942195136203,
+        "waveform_nrmse": 5.780486279152958e-06
+      },
+      {
+        "phase_deg": 30,
+        "theory_gain": 0.8660254037844387,
+        "simulated_gain": 0.8660203977371086,
+        "waveform_nrmse": 5.006047316123641e-06
+      },
+      {
+        "phase_deg": 60,
+        "theory_gain": 0.5000000000000001,
+        "simulated_gain": 0.4999971097574608,
+        "waveform_nrmse": 2.890242528181472e-06
+      },
+      {
+        "phase_deg": 90,
+        "theory_gain": 6.123233995736766e-17,
+        "simulated_gain": 2.0067642972022666e-12,
+        "waveform_nrmse": 4.737104369733097e-11
+      }
+    ],
+    "offset_results": [
+      {
+        "carrier_offset_hz": 1,
+        "measured_signed_beat_hz": 1.0,
+        "waveform_nrmse": 4.090337488797555e-06,
+        "max_signed_envelope_error": 5.7824641112036446e-06
+      },
+      {
+        "carrier_offset_hz": 5,
+        "measured_signed_beat_hz": 5.0,
+        "waveform_nrmse": 4.160062820624174e-06,
+        "max_signed_envelope_error": 5.829865708628645e-06
+      },
+      {
+        "carrier_offset_hz": 20,
+        "measured_signed_beat_hz": 20.0,
+        "waveform_nrmse": 5.198580296941354e-06,
+        "max_signed_envelope_error": 6.586113647788494e-06
+      }
+    ],
+    "numerical_error_limit": 0.001,
+    "checks_passed": true,
+    "limits": "No noise, no room, no recording; offset demonstration is not offset compensation"
+  },
+  "pulse": {
+    "seed": 20261204,
+    "bits": 512,
+    "fs_hz": 48000,
+    "carrier_hz": 4000,
+    "baud": 50,
+    "duration_s": 10.24,
+    "smoothing": "Unit-sum symmetric Hann convolution of rectangular baseband; edge padding; offline centered alignment",
+    "kernel_samples": 961,
+    "kernel_span_s": 0.02,
+    "psd_method": "One-sided Welch; Hann analysis window; no detrending; density scaling",
+    "welch_segment_samples": 48000,
+    "overlap_samples": 24000,
+    "welch_segments": 19,
+    "frequency_resolution_hz": 1.0,
+    "normalization": "Each PSD integrates to unit total power across all one-sided frequencies",
+    "in_band_half_width_hz": 150,
+    "rectangular": {
+      "welch_total_power": 0.4999999999999975,
+      "out_of_band_fraction": 0.03374521516333994,
+      "symmetric_99_percent_bandwidth_hz": 1032.0
+    },
+    "smoothed": {
+      "welch_total_power": 0.3962088804512125,
+      "out_of_band_fraction": 6.267942423192612e-07,
+      "symmetric_99_percent_bandwidth_hz": 76.0
+    },
+    "raw_rectangular_mean_square": 0.4999999999999991,
+    "raw_smoothed_mean_square": 0.3978702335725895,
+    "out_of_band_fraction_reduction_db": 47.31087203176156,
+    "main_rectangular_bit_errors": 0,
+    "main_smoothed_bit_errors": 0,
+    "compatibility_cases": 32,
+    "compatibility_bits_per_method": 4096,
+    "all_compatibility_cases_passed": true,
+    "scope": "Single fixed-seed descriptive PSD comparison; noiseless known timing/phase; no acoustic test"
+  },
+  "example": {
+    "recording": "1204_C_d03_extra_v1.wav",
+    "packet_start_s": 4.006125,
+    "frame_start_s": 4.406125,
+    "packet_end_s": 5.526125,
+    "phase_deg": 163.4801662408912,
+    "waveform_display": "Entire recording represented by nonoverlapping 1 ms min/max bins; no raw audio in release"
+  },
+  "quality_windows": [
+    {
+      "recording": "1204_C_d03_extra_v1.wav",
+      "near_full_scale_samples": 0,
+      "window_start_s": 4.074625,
+      "window_end_s": 4.077645833333333,
+      "window_selection": "0.07 s into preamble"
+    },
+    {
+      "recording": "1204_C_d03_extra_v2.wav",
+      "near_full_scale_samples": 188,
+      "window_start_s": 4.835604166666666,
+      "window_end_s": 4.838625,
+      "window_selection": "first near-full-scale sample"
+    },
+    {
+      "recording": "1204_C_d03_extra_v3.wav",
+      "near_full_scale_samples": 17,
+      "window_start_s": 4.9765625,
+      "window_end_s": 4.979583333333333,
+      "window_selection": "first near-full-scale sample"
+    }
+  ],
+  "derived_data_sha256": {
+    "acoustic_recordings.csv": "406eff106e8020964ed20f6b879e0f9ba4cf571aeeb1b2da372348048dd5d057",
+    "analog.npz": "5fd8e17885112a2c15306bd0e5e5bddbe95b68b994bad29ca676dc5d0cdabaa7",
+    "beat_1.npz": "7633082e8a7debf9e352282dc21b0d1f69a8192dc7816ae2160f3d2c4cda3667",
+    "beat_20.npz": "36f0be28acc4a2693c44c77036fbebcb8f859434effd1dc8fde3e0aacdc65819",
+    "beat_5.npz": "e1d6e8e09baf9cbcc583c26236087f5a5efcc55e0c40035c863abb30dc870456",
+    "distance_batches.csv": "9b66cb781290a9e307239df1742cca1e63211defe485b2e1eaec509258ace28d",
+    "distance_groups.csv": "1c608ff797a84b2377de0d5e7afdf36758f34bdaf043584bc9f260c016eec28b",
+    "failure_groups.csv": "e6d2bb28a82e8c370997905460085eb700a08b341d0aa3d42dc2383e1e60f59b",
+    "phase.npz": "de01208a218dfe4cc8e026a6ba1a568f010d1f88123697ff983654a45afa5efa",
+    "phase_440_waveforms.npz": "d55ab7f8974f0b42042837136c8c2fa1bbcb00e881df7e6f282159652cff2cb3",
+    "pulse_spectrum.npz": "c69bea874353222432f6a0b7bf80d6c10524de9562fe486f3421c924ae632b5d",
+    "pulse_waveform.npz": "af03ac612ef5d2ad5ead9f85a65fc41fac87b4a153ac37bcf0170d300763b0e8",
+    "quality_1.npz": "e30b1e42ce9657e1846ac2109531c525e76bc0bb9ee7502c06ca0cde861fb022",
+    "quality_2.npz": "f2bda8feb873eefc731c3ea7ad2f76d80627e5083d442f245d4e93a7b756d6f7",
+    "quality_3.npz": "44a5aeda233f15dc7c3391abca6771bfda9ed6dbcfde35abc7954949e442bb58",
+    "successful_capture.npz": "5d297e5a5f2d9b311164c764e3ef525ed2f814c4c2dab0591e1b83e3ccc2b6e3",
+    "two_tone.npz": "0aa4f2f92a81429e8678636bfe777dfbd6a7f57409d940e727707afed3068c24",
+    "volume_groups.csv": "be5cfd425173f8acb0dd226d2cb6c1d295f07e8833daea19b1aded5bfe169c84"
+  }
+}
