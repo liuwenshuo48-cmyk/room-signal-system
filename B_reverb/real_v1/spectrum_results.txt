@@ -1,0 +1,7 @@
+Real room spectrum analysis
+Sample rate: 48000 Hz
+Welch segment length: 2048
+Spectrogram segment length: 1024
+Spectrogram overlap: 768
+Display range: 0-8000 Hz
+RMS normalization: enabled

@@ -1,0 +1,22 @@
+Real measured impulse responses
+Sample rate: 48000 Hz
+Dry audio duration: 14.185333 s
+Classroom: aligned takes 1, 2, 3
+Corridor: takes 1, 2
+Corridor take 3 excluded from representative IR
+
+CLASSROOM
+IR samples: 144240
+IR duration: 3.005000 s
+Output samples: 825135
+Output duration: 17.190313 s
+Playback gain: 0.54096194
+Output peak: 0.950000
+
+CORRIDOR
+IR samples: 144240
+IR duration: 3.005000 s
+Output samples: 825135
+Output duration: 17.190313 s
+Playback gain: 0.47794995
+Output peak: 0.950000
