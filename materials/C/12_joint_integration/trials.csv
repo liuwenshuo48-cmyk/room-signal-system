@@ -1,0 +1,197 @@
+ir,snr_db,trial,method,fc_hz,ok,decoded_text,reason,preamble_start_sample,frame_start_sample,detection_score,sync_word_ok,payload_bit_errors,payload_bits_compared,payload_ber,ber_reason
+unit,no_added_noise,1,raw,4000,True,OUC,CRC passed,24000,43200,0.9932699819196822,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,no_added_noise,1,raw,7000,True,HELLO,CRC passed,24000,43200,0.9952304867901356,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.993269981919682,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9952304867901358,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,1,raw,4000,True,OUC,CRC passed,24000,43200,0.9932319267374277,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,1,raw,7000,True,HELLO,CRC passed,24000,43200,0.9951437603690857,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932319267374279,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951437603690859,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,2,raw,4000,True,OUC,CRC passed,24000,43200,0.9932177094806479,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,2,raw,7000,True,HELLO,CRC passed,24000,43200,0.9951852467097859,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932177094806481,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951852467097859,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,3,raw,4000,True,OUC,CRC passed,24000,43200,0.993222283766327,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,3,raw,7000,True,HELLO,CRC passed,24000,43200,0.9951943493479471,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.993222283766327,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951943493479469,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,1,raw,4000,True,OUC,CRC passed,24000,43200,0.9916457919582954,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,1,raw,7000,True,HELLO,CRC passed,24000,43200,0.9935910075239789,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9916457919582957,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9935910075239793,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,2,raw,4000,True,OUC,CRC passed,24000,43200,0.9915822553153537,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,2,raw,7000,True,HELLO,CRC passed,24000,43200,0.9936711864336474,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9915822553153539,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9936711864336477,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,3,raw,4000,True,OUC,CRC passed,24000,43200,0.9917147050310805,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,3,raw,7000,True,HELLO,CRC passed,24000,43200,0.9934369448966741,True,0,40,0.0,reference-aligned payload; conditional on sync
+unit,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9917147050310804,True,0,24,0.0,reference-aligned payload; conditional on sync
+unit,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9934369448966742,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,no_added_noise,1,raw,4000,True,OUC,CRC passed,24936,44136,0.3562550185857773,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,no_added_noise,1,raw,7000,False,,sync word mismatch,24848,44048,0.43892977794580856,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932272623391241,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951755945477365,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,1,raw,4000,True,OUC,CRC passed,24936,44136,0.35629234937224613,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,1,raw,7000,False,,sync word mismatch,24848,44048,0.43906855144025964,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9929545731304508,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949340798231695,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,2,raw,4000,True,OUC,CRC passed,24936,44136,0.3564883726986787,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,2,raw,7000,False,,sync word mismatch,24848,44048,0.4390281424435419,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930330513333375,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949587091281255,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,3,raw,4000,True,OUC,CRC passed,24936,44136,0.35630067513663655,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,3,raw,7000,False,,sync word mismatch,24848,44048,0.4388590000295288,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9929672327018811,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949239812057804,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,1,raw,4000,True,OUC,CRC passed,24936,44136,0.35642364839646706,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,1,raw,7000,False,,sync word mismatch,24848,44048,0.43822767669720125,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.987009989520186,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9888406845528568,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,2,raw,4000,True,OUC,CRC passed,24936,44136,0.3549847481448858,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,2,raw,7000,False,,sync word mismatch,24848,44048,0.44015499088995497,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9861904377056564,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9873748746525112,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,3,raw,4000,True,OUC,CRC passed,24936,44136,0.35544184725005423,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,3,raw,7000,False,,sync word mismatch,24848,44048,0.4391607946928693,False,,0,,synchronization unavailable
+classroom_pos1_new_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.985913441479076,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take1_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9872507261203406,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,no_added_noise,1,raw,4000,True,OUC,CRC passed,24936,44136,0.3682037082153831,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,no_added_noise,1,raw,7000,False,,frame CRC failed,25050,44250,0.42868882701310623,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9931929987787157,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951913056553521,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,1,raw,4000,True,OUC,CRC passed,24936,44136,0.36834993128516985,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,1,raw,7000,False,,frame CRC failed,25050,44250,0.4287257939938822,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930224330435543,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9948752170224733,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,2,raw,4000,True,OUC,CRC passed,24936,44136,0.3683691469010116,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,2,raw,7000,False,,frame CRC failed,25050,44250,0.42863745294961486,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9927534654842637,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.994944164372854,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,3,raw,4000,True,OUC,CRC passed,24936,44136,0.36806131934576053,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,3,raw,7000,False,,frame CRC failed,25050,44250,0.42867524596786366,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9929124282662908,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9948373733644891,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,1,raw,4000,True,OUC,CRC passed,24936,44136,0.3679235737770898,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,1,raw,7000,False,,frame CRC failed,25050,44250,0.42565368309720386,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9837983860700079,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.985586123238282,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,2,raw,4000,True,OUC,CRC passed,24936,44136,0.36701310765831324,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,2,raw,7000,False,,frame CRC failed,25050,44250,0.4270201366168201,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9838189073615872,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9869554386226359,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,3,raw,4000,True,OUC,CRC passed,24936,44136,0.3664518833037014,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,3,raw,7000,False,,frame CRC failed,25050,44250,0.4274182683082121,True,1,40,0.025,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9837775746079398,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take2_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9823753347453282,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,no_added_noise,1,raw,4000,True,OUC,CRC passed,24936,44136,0.38909615446845663,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,no_added_noise,1,raw,7000,True,HELLO,CRC passed,24243,43443,0.4435949001563486,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932347123778142,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9952177534876446,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,1,raw,4000,True,OUC,CRC passed,24936,44136,0.38930310147771596,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,1,raw,7000,True,HELLO,CRC passed,24243,43443,0.44306949222986775,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930092015046854,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9947577074333449,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,2,raw,4000,True,OUC,CRC passed,24936,44136,0.3891474754330242,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,2,raw,7000,True,HELLO,CRC passed,24243,43443,0.44337256394202135,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9928939814302495,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9947569211706021,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,3,raw,4000,True,OUC,CRC passed,24936,44136,0.38895856145617774,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,3,raw,7000,True,HELLO,CRC passed,24243,43443,0.4433543825593406,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9929417068517348,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9948794752210482,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,1,raw,4000,True,OUC,CRC passed,24936,44136,0.38835857685036307,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,1,raw,7000,True,HELLO,CRC passed,24243,43443,0.44182706948539835,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9826130517134952,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9819702208276171,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,2,raw,4000,True,OUC,CRC passed,24936,44136,0.3883405231511974,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,2,raw,7000,True,HELLO,CRC passed,24243,43443,0.443185794357776,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9852994970078693,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9858329583162293,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,3,raw,4000,True,OUC,CRC passed,24936,44136,0.3880277001683985,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,3,raw,7000,True,HELLO,CRC passed,24243,43443,0.44061522687637605,True,0,40,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9838344807204439,True,0,24,0.0,reference-aligned payload; conditional on sync
+classroom_pos1_new_take3_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9763931356914559,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,no_added_noise,1,raw,4000,False,,no reliable preamble,,,0.267974402647837,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,no_added_noise,1,raw,7000,False,,sync word mismatch,24245,43445,0.48541305689381836,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932187685586011,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.995185445408612,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,1,raw,4000,False,,no reliable preamble,,,0.2682096286519321,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,1,raw,7000,False,,sync word mismatch,24245,43445,0.48487337515446555,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930072654707681,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949553500042436,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,2,raw,4000,False,,no reliable preamble,,,0.2679722850061872,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,2,raw,7000,False,,sync word mismatch,24245,43445,0.4853426729149968,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9929678755337152,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949541026282002,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,3,raw,4000,False,,no reliable preamble,,,0.2676991862638738,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,3,raw,7000,False,,sync word mismatch,24245,43445,0.4854133916742987,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930897761990052,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949200524040844,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,1,raw,4000,False,,no reliable preamble,,,0.26775327975643987,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,1,raw,7000,False,,sync word mismatch,24244,43444,0.48076536778065426,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9868634205248462,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9869312836166698,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,2,raw,4000,False,,no reliable preamble,,,0.2676127668669222,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,2,raw,7000,False,,sync word mismatch,24245,43445,0.4850226949457359,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9854804602360966,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9883795031782872,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,3,raw,4000,False,,no reliable preamble,,,0.26684489827063124,,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,3,raw,7000,False,,sync word mismatch,24245,43445,0.4831850622658994,False,,0,,synchronization unavailable
+corridor_pos1_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9866861658911972,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take1_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9870091469960326,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,no_added_noise,1,raw,4000,False,,no reliable preamble,,,0.2946120640407981,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,no_added_noise,1,raw,7000,False,,sync word mismatch,24244,43444,0.43884503373267236,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932512624741942,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9951482366705332,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,1,raw,4000,False,,no reliable preamble,,,0.2945358207887259,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,1,raw,7000,False,,sync word mismatch,24244,43444,0.43821097874745196,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930502551236736,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9948878002653416,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,2,raw,4000,False,,no reliable preamble,,,0.2943027545966714,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,2,raw,7000,False,,sync word mismatch,24244,43444,0.4388135654235702,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.993069482663918,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949250758047706,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,3,raw,4000,False,,no reliable preamble,,,0.2946281239990942,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,3,raw,7000,False,,sync word mismatch,24244,43444,0.4387943897507434,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9931746351799888,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949425488708876,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,1,raw,4000,False,,no reliable preamble,,,0.2951906564335963,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,1,raw,7000,False,,sync word mismatch,24244,43444,0.4345791826576512,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.988851512189365,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9873136292583189,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,2,raw,4000,False,,no reliable preamble,,,0.2930791564763763,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,2,raw,7000,False,,sync word mismatch,24244,43444,0.4382150350144979,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.987202087913967,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9863440659540502,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,3,raw,4000,False,,no reliable preamble,,,0.29508420129207785,,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,3,raw,7000,False,,sync word mismatch,24244,43444,0.4358946363778444,False,,0,,synchronization unavailable
+corridor_pos1_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9876707661867173,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take2_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9849197379774043,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,no_added_noise,1,raw,4000,False,,no reliable preamble,,,0.2930183568678382,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,no_added_noise,1,raw,7000,False,,sync word mismatch,24239,43439,0.49391792998009293,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9932596418681374,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9949577232633617,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,1,raw,4000,False,,no reliable preamble,,,0.2930842825699251,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,1,raw,7000,False,,sync word mismatch,24240,43440,0.49434493567299076,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.99310970523589,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9946484570143742,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,2,raw,4000,False,,no reliable preamble,,,0.2932315634354868,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,2,raw,7000,False,,sync word mismatch,24240,43440,0.4938262417194272,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9931482185401833,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9946480648737758,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,3,raw,4000,False,,no reliable preamble,,,0.29313934257587376,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,3,raw,7000,False,,sync word mismatch,24240,43440,0.493981916815066,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9930365474208253,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.994814262954045,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,1,raw,4000,False,,no reliable preamble,,,0.2933728205193046,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,1,raw,7000,False,,sync word mismatch,24240,43440,0.49490090041184776,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9877202793439023,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.983926145299108,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,2,raw,4000,False,,no reliable preamble,,,0.2945121462114301,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,2,raw,7000,False,,sync word mismatch,24239,43439,0.49336707794830403,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9879043017864753,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9820393623806515,True,0,40,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,3,raw,4000,False,,no reliable preamble,,,0.29333810275595223,,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,3,raw,7000,False,,sync word mismatch,24240,43440,0.49553137560946353,False,,0,,synchronization unavailable
+corridor_pos1_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,CRC passed,24000,43200,0.9874457233754331,True,0,24,0.0,reference-aligned payload; conditional on sync
+corridor_pos1_take3_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,CRC passed,24000,43200,0.9828740771953495,True,0,40,0.0,reference-aligned payload; conditional on sync

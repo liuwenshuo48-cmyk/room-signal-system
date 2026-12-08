@@ -1,0 +1,50 @@
+{
+  "ir": "unit",
+  "ir_sha256": null,
+  "fs_hz": 48000,
+  "baud": 50,
+  "noise": "none added",
+  "snr_db": null,
+  "seed": 20261208,
+  "snr_definition": "mean power of entire padded received dual-packet waveform",
+  "equalizer_eps": 0.01,
+  "description": "Offline channel simulation; equalizer knows exact IR",
+  "channels": [
+    {
+      "fc_hz": 4000,
+      "expected_text": "OUC",
+      "before": {
+        "ok": true,
+        "text": "OUC",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.9932699819196822
+      },
+      "after": {
+        "ok": true,
+        "text": "OUC",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.993269981919682
+      }
+    },
+    {
+      "fc_hz": 7000,
+      "expected_text": "HELLO",
+      "before": {
+        "ok": true,
+        "text": "HELLO",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.9952304867901356
+      },
+      "after": {
+        "ok": true,
+        "text": "HELLO",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.9952304867901358
+      }
+    }
+  ]
+}

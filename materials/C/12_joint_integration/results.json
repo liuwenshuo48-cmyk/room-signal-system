@@ -1,0 +1,435 @@
+{
+  "fs_hz": 48000,
+  "baud": 50,
+  "carriers_hz": [
+    4000,
+    7000
+  ],
+  "messages": [
+    "OUC",
+    "HELLO"
+  ],
+  "seed": 20261208,
+  "equalizer_eps": 0.01,
+  "measured_irs": [
+    {
+      "name": "classroom_pos1_new_take1_aligned_ir",
+      "sha256": "339d8d42dd495464e2b4de60736ec8e3ff3cbbf8e7931a273497781960cc64ea",
+      "samples": 144240,
+      "peak_sample": 240
+    },
+    {
+      "name": "classroom_pos1_new_take2_aligned_ir",
+      "sha256": "c5bd35698f8d992e568a74e4821a412fb582411997caec72e159e9108c31158f",
+      "samples": 144240,
+      "peak_sample": 240
+    },
+    {
+      "name": "classroom_pos1_new_take3_aligned_ir",
+      "sha256": "a8e4ca423875f52772fa25bc507578cb21627b1fe531849467e4a9d6b1538f88",
+      "samples": 144240,
+      "peak_sample": 240
+    },
+    {
+      "name": "corridor_pos1_take1_aligned_ir",
+      "sha256": "8b03de5418ac1c0a195bf870de2bb9e381783377ee4f2cfcaf0549b53a6a4f5a",
+      "samples": 144240,
+      "peak_sample": 240
+    },
+    {
+      "name": "corridor_pos1_take2_aligned_ir",
+      "sha256": "162b5863e29f3d2ba8350c7d3aa0b58bab3318e84f12c7901bf967cac5d03c83",
+      "samples": 144240,
+      "peak_sample": 240
+    },
+    {
+      "name": "corridor_pos1_take3_aligned_ir",
+      "sha256": "bc8d963279ae6651c62d2a793001307bbbec24134c25e268b035801ea4cff0e7",
+      "samples": 144240,
+      "peak_sample": 240
+    }
+  ],
+  "receiver": "D1 two-stage synchronization with common.fdm filters",
+  "ir_sample_rate_assumption_hz": 48000,
+  "snr_definition": "mean power of entire padded received dual-packet waveform",
+  "summary": [
+    {
+      "ir": "unit",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "unit",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "unit",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "unit",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "unit",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "unit",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 1,
+      "channel_pass": 1,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 3,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 3,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take1_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 1,
+      "channel_pass": 1,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 3,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 3,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take2_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "classroom_pos1_new_take3_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 1,
+      "channel_pass": 0,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take1_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 1,
+      "channel_pass": 0,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take2_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 1,
+      "channel_pass": 0,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": "no_added_noise",
+      "method": "known_ir_equalizer",
+      "dual_pass": 1,
+      "trials": 1,
+      "channel_pass": 2,
+      "channels": 2
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": 30,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": 30,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": 15,
+      "method": "raw",
+      "dual_pass": 0,
+      "trials": 3,
+      "channel_pass": 0,
+      "channels": 6
+    },
+    {
+      "ir": "corridor_pos1_take3_aligned_ir",
+      "snr_db": 15,
+      "method": "known_ir_equalizer",
+      "dual_pass": 3,
+      "trials": 3,
+      "channel_pass": 6,
+      "channels": 6
+    }
+  ]
+}

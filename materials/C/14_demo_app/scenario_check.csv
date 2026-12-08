@@ -1,0 +1,43 @@
+model,snr_db,before_dual_pass,after_dual_pass,before_reason_4k,before_reason_7k,after_reason_4k,after_reason_7k
+Unit channel,no_added_noise,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Unit channel,30,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Unit channel,15,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Unit channel,0,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Unit channel,-15,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Unit channel,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 1,no_added_noise,False,True,CRC passed,sync word mismatch,CRC passed,CRC passed
+Classroom 1,30,False,True,CRC passed,sync word mismatch,CRC passed,CRC passed
+Classroom 1,15,False,True,CRC passed,sync word mismatch,CRC passed,CRC passed
+Classroom 1,0,False,True,CRC passed,sync word mismatch,CRC passed,CRC passed
+Classroom 1,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 1,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 2,no_added_noise,False,True,CRC passed,frame CRC failed,CRC passed,CRC passed
+Classroom 2,30,False,True,CRC passed,frame CRC failed,CRC passed,CRC passed
+Classroom 2,15,False,True,CRC passed,frame CRC failed,CRC passed,CRC passed
+Classroom 2,0,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Classroom 2,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 2,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 3,no_added_noise,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Classroom 3,30,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Classroom 3,15,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Classroom 3,0,True,True,CRC passed,CRC passed,CRC passed,CRC passed
+Classroom 3,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Classroom 3,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 1,no_added_noise,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 1,30,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 1,15,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 1,0,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 1,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 1,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 2,no_added_noise,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 2,30,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 2,15,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 2,0,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 2,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 2,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 3,no_added_noise,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 3,30,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 3,15,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 3,0,False,True,no reliable preamble,sync word mismatch,CRC passed,CRC passed
+Corridor 3,-15,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble
+Corridor 3,-30,False,False,no reliable preamble,no reliable preamble,no reliable preamble,no reliable preamble

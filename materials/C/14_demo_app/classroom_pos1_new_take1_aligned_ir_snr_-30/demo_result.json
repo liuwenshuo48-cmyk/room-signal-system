@@ -1,0 +1,50 @@
+{
+  "ir": "classroom_pos1_new_take1_aligned_ir.npy",
+  "ir_sha256": "339d8d42dd495464e2b4de60736ec8e3ff3cbbf8e7931a273497781960cc64ea",
+  "fs_hz": 48000,
+  "baud": 50,
+  "noise": "AWGN",
+  "snr_db": -30,
+  "seed": 20261208,
+  "snr_definition": "mean power of entire padded received dual-packet waveform",
+  "equalizer_eps": 0.01,
+  "description": "Offline channel simulation; equalizer knows exact IR",
+  "channels": [
+    {
+      "fc_hz": 4000,
+      "expected_text": "OUC",
+      "before": {
+        "ok": false,
+        "text": "",
+        "reason": "no reliable preamble",
+        "frame_start_sample": null,
+        "detection_score": 0.12351804122620882
+      },
+      "after": {
+        "ok": false,
+        "text": "",
+        "reason": "no reliable preamble",
+        "frame_start_sample": null,
+        "detection_score": 0.12132490258728705
+      }
+    },
+    {
+      "fc_hz": 7000,
+      "expected_text": "HELLO",
+      "before": {
+        "ok": false,
+        "text": "",
+        "reason": "no reliable preamble",
+        "frame_start_sample": null,
+        "detection_score": 0.13838610008890032
+      },
+      "after": {
+        "ok": false,
+        "text": "",
+        "reason": "no reliable preamble",
+        "frame_start_sample": null,
+        "detection_score": 0.13556452493944204
+      }
+    }
+  ]
+}

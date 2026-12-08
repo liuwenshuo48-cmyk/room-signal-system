@@ -1,0 +1,50 @@
+{
+  "ir": "corridor_pos1_take1_aligned_ir.npy",
+  "ir_sha256": "8b03de5418ac1c0a195bf870de2bb9e381783377ee4f2cfcaf0549b53a6a4f5a",
+  "fs_hz": 48000,
+  "baud": 50,
+  "noise": "AWGN",
+  "snr_db": 15,
+  "seed": 20261208,
+  "snr_definition": "mean power of entire padded received dual-packet waveform",
+  "equalizer_eps": 0.01,
+  "description": "Offline channel simulation; equalizer knows exact IR",
+  "channels": [
+    {
+      "fc_hz": 4000,
+      "expected_text": "OUC",
+      "before": {
+        "ok": false,
+        "text": "",
+        "reason": "no reliable preamble",
+        "frame_start_sample": null,
+        "detection_score": 0.2680028676606878
+      },
+      "after": {
+        "ok": true,
+        "text": "OUC",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.9865411704375625
+      }
+    },
+    {
+      "fc_hz": 7000,
+      "expected_text": "HELLO",
+      "before": {
+        "ok": false,
+        "text": "",
+        "reason": "sync word mismatch",
+        "frame_start_sample": 43444,
+        "detection_score": 0.4862045698494445
+      },
+      "after": {
+        "ok": true,
+        "text": "HELLO",
+        "reason": "CRC passed",
+        "frame_start_sample": 43200,
+        "detection_score": 0.985704519746768
+      }
+    }
+  ]
+}

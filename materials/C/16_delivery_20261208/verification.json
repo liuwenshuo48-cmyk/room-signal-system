@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "latest_remote_base": "82df2954fddba15e82bf9f0ccdec85dd820b3d15",
+  "checks": {
+    "latest_remote_joint_evaluations": 196,
+    "joint_records_match": true,
+    "terminal_case_matches": true,
+    "html_scenarios": 42,
+    "html_matches_scenario_check": true,
+    "html_sha256_matches": true,
+    "python_syntax": "passed",
+    "single_file_limit_bytes": 10000000,
+    "secret_pattern_scan": "passed; limited patterns only",
+    "native_gui": "prior same-day run, language, export and layout checks passed",
+    "html_javascript": "prior same-day synthetic DOM check: 42 scenarios x 2 languages passed",
+    "html_visual_browser_review": "not verified: local browser access restrictions"
+  },
+  "external_actions": {
+    "committed": false,
+    "pushed": false,
+    "teammate_review_confirmed": false,
+    "video_recorded": false
+  },
+  "scope": "New C code and materials only; no common, D1, D2, root README, raw recordings or signing state changes"
+}

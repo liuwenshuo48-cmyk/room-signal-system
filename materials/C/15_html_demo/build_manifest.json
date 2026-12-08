@@ -1,0 +1,13 @@
+{
+  "case_count": 42,
+  "html_sha256": "8268374136cf9cbc868cce612e0bac726379e1e4eb4f69e381894708d7979fe2",
+  "ir_hashes": {
+    "unit": null,
+    "classroom_pos1_new_take1_aligned_ir.npy": "339d8d42dd495464e2b4de60736ec8e3ff3cbbf8e7931a273497781960cc64ea",
+    "classroom_pos1_new_take2_aligned_ir.npy": "c5bd35698f8d992e568a74e4821a412fb582411997caec72e159e9108c31158f",
+    "classroom_pos1_new_take3_aligned_ir.npy": "a8e4ca423875f52772fa25bc507578cb21627b1fe531849467e4a9d6b1538f88",
+    "corridor_pos1_take1_aligned_ir.npy": "8b03de5418ac1c0a195bf870de2bb9e381783377ee4f2cfcaf0549b53a6a4f5a",
+    "corridor_pos1_take2_aligned_ir.npy": "162b5863e29f3d2ba8350c7d3aa0b58bab3318e84f12c7901bf967cac5d03c83",
+    "corridor_pos1_take3_aligned_ir.npy": "bc8d963279ae6651c62d2a793001307bbbec24134c25e268b035801ea4cff0e7"
+  }
+}
