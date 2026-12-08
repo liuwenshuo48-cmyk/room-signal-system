@@ -11,8 +11,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy.io import wavfile
-from scipy.signal import butter, fftconvolve, sosfiltfilt, sosfreqz
+from scipy.signal import butter, fftconvolve, sosfreqz
 
+from common.fdm import bandpass, fdm_mix, crosstalk_db
 from common.constants import BAUD, FC1, FC2, FS
 from common.modem import build_frame, demodulate, modulate, text_to_bits
 from .d1_sync import make_packet, receive_packet
@@ -32,13 +33,13 @@ def pad(x, size):
 
 
 def receive(x, fc):
-    wide = sosfiltfilt(band(fc, 1150, 4), x)
+    wide = bandpass(x, fc, 2300, 4)
     sync = receive_packet(wide, fc)
     start = sync["frame_start_sample"]
     if start is None:
         return sync
     # Keep chirp for acquisition, use narrow BPSK branch after the silent gap.
-    narrow = sosfiltfilt(band(fc, 125, 4), x)
+    narrow = bandpass(x, fc, 250, 4)
     wide[start:] = narrow[start:]
     return receive_packet(wide, fc)
 
@@ -55,10 +56,9 @@ def sweep():
             # Silence before and after both frames keeps filter edges off the data.
             waves = [np.pad(pad(w, max(map(len, waves))), FS//10) for w in waves]
             for i, fc in enumerate(freqs):
-                sos = band(fc, 125, order)
-                own, leak = [sosfiltfilt(sos, waves[j]) for j in (i, 1-i)]
+                own, leak = [bandpass(waves[j], fc, 250, order) for j in (i, 1-i)]
                 window = slice(FS//10, FS//10+min(map(len, frames))*(FS//BAUD))
-                db = 10*np.log10(np.sum(leak[window]**2)/np.sum(own[window]**2))
+                db = crosstalk_db(own[window], leak[window])
                 body = (own+leak)[FS//10:][:len(frames[i])*(FS//BAUD)]
                 errors = int(np.count_nonzero(demodulate(body, fc, BAUD) != frames[i]))
                 rows.append((order, gap, i+1, db, errors, len(frames[i]), errors/len(frames[i])))
@@ -86,11 +86,12 @@ def main():
         fs, x = wavfile.read(args.recording)
         if fs != FS or x.ndim != 1:
             parser.error("Expected mono 48000 Hz WAV")
-        print(json.dumps([receive(x.astype(float), fc) for fc in carriers], indent=2))
-        return
+        pair = [receive(x.astype(float), fc) for fc in carriers]
+        print(json.dumps(pair, indent=2))
+        return 0 if all(result["ok"] for result in pair) else 1
     sweep()
     waves = [make_packet(m, fc) for m, fc in zip(messages, carriers)]
-    x = np.pad(sum(pad(w, max(map(len,waves))) for w in waves), FS//2)
+    x = np.pad(fdm_mix(waves), FS//2)
     pcm = np.rint(x * (0.8*32767/max(abs(x)))).astype(np.int16)
     wavfile.write(out/"play.wav", FS, pcm)
     _, pcm = wavfile.read(out/"play.wav")
@@ -127,6 +128,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
 
 
