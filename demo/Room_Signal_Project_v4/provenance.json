@@ -1,0 +1,97 @@
+{
+  "sources": {
+    "materials/C/15_html_demo/Room_Signal_Demo.html": "8268374136cf9cbc868cce612e0bac726379e1e4eb4f69e381894708d7979fe2",
+    "data/raw/C/1204_C_d03_v2.wav": "c75c6f630a9ed2ab05a1161b866948053d448efd0377fefbfe7c6ede17d0e48d",
+    "data/raw/C/1204_C_d20_v1.wav": "0f82e82594d4c696bc23a7ff49d3b54d99a8ae5eb5981e089eaae1d89ee4cd60",
+    "materials/D1/01_双路频分复用_v3/field/trial2.wav": "3bef880416ea59b585ec3ed0ca887a6ef2cf705987595e62863ad5ac8130acc7",
+    "materials/D1/01_双路频分复用_v3/field/trial2.json": "adf787a57964904753446b7233b506d2ac4e6cefa5bc5a7447cb536f69f3a4d5",
+    "materials/D2/01_bpsk_baseline/result_D2_ber_room_awgn_v1.csv": "5059716233a8ead6f641074321e51468d294012b443d03cf76735aee87172bea",
+    "materials/D2/03_ber_sweeps/result_D2_ber_sweeps_v1.csv": "4a10dae8be8dc31ef186b6e1ba15e70386b73c0dbdc6b6d6e2ceeb1ff6e32040",
+    "materials/D2/04_echo_mitigation/result_D2_echo_mitigation_v1.csv": "66c06ad1155c57c491f4a00a9a2d577c8d0d50d7d869a41cc5791ac16204d4e9",
+    "A_package/results/result_classroom_rt60.csv": "b4b151765ceb050565d223d99db10da6f26e19c60817d4aa17271ed771bef726",
+    "A_package/classroom_ir/classroom_pos1_new_take1_aligned_ir.npy": "339d8d42dd495464e2b4de60736ec8e3ff3cbbf8e7931a273497781960cc64ea",
+    "A_package/results/result_classroom_frequency_response.csv": "abb4a30522efb1527a7d8497399dab1d6719b2461f45afbd2d3b224a7eea7f64",
+    "A_package/results/result_corridor_rt60.csv": "8c7ef6f40454bdce3bd5d1a2b42c47ffa62f59ff3178d1c69b948bfa225623f6",
+    "A_package/corridor_ir/corridor_pos1_take1_aligned_ir.npy": "8b03de5418ac1c0a195bf870de2bb9e381783377ee4f2cfcaf0549b53a6a4f5a",
+    "A_package/results/result_corridor_frequency_response.csv": "b96d9eeeb0d369bb62453bb400993ef5ea0ffe9a26b11d9206cc4893a384ee7f",
+    "A_package/processing_inputs/reference/sweep_only.wav": "af9c380e8829a8f14b57aea4b513b2c93181fcf3760fa1c70026fabffe89e7ff",
+    "B_reverb/inputs/dry.wav": "302ff687772a1e55e67266bf0b5d6c0d8840014ddbb8d927ff42f7370b76abe9",
+    "B_reverb/real_v1/real_rt60_results.csv": "a990701e11ee3f61d9615dc90560e81b97f38ace4ed0e9b3f75b959870cabd57",
+    "B_reverb/real_v1/alignment_check.csv": "cebfc5ea676ea7611e5d4cfd190e68c99789fcc41d13b0043a06ac9c93200299",
+    "B_reverb/real_v1/ir_classroom_mean.npy": "93ecec3e9c00f65460b92b3951f787e9b89cd898a9663d22f266791e2ade3369",
+    "B_reverb/real_v1/convolution_classroom.npy": "6198487993e288270cb5a99fe90b0f69a0d9f11c5d53183bfa4b636c36f99582",
+    "B_reverb/real_v1/reverb_classroom.wav": "94418765d95dfdf8b14be1d1f9fa8319e70212e1fc25083e811ba25139a8e55f",
+    "B_reverb/real_v1/equalization/equalized_classroom.wav": "ee3ef041b58eec85bef19481de0013037c97db1856a093430430ea95dd9d8fcf",
+    "B_reverb/real_v1/ir_corridor_mean.npy": "82cfdeebe340f6269ae870dcbb266a0e5921c57309a626cc23151f0bd04664af",
+    "B_reverb/real_v1/convolution_corridor.npy": "644e1ac32b970ea028a5d4a3181dcb70023b65747ddd32f690c70deb112af263",
+    "B_reverb/real_v1/reverb_corridor.wav": "ba1edd14f0016efa5a2c3e5ae667043d56f7b2795a16ce66132cc3365d9f9ef9",
+    "B_reverb/real_v1/equalization/equalized_corridor.wav": "d8163ec2394392103934fdb2eb0e11f7bbdf7faf1a383318324e501afd173618",
+    "materials/C/01_phase/phase_response.csv": "09c56337cd95f35944ad285e3bea65a2bd1b09b8682a04ff2615f3bf7d859b6d",
+    "materials/C/04_analog/analog_summary.json": "678ec8dd533ef6e634758138951ced3d698c322505c21e04f210d15e55cad468",
+    "materials/D1/01_双路频分复用_v3/results/sweep.csv": "4f372b3262fc6745741eafdf12cf775f3f4b6c5a2b3b154d76e8e580c6305eac",
+    "materials/C/04_analog/modulation_data.npz": "8a7d4d0d9c638cee35cad636e831f5ab15fadca949438ebf1d320d50e7944657"
+  },
+  "assets": {
+    "A_sweep.wav": {
+      "bytes": 768044,
+      "sha256": "af9c380e8829a8f14b57aea4b513b2c93181fcf3760fa1c70026fabffe89e7ff"
+    },
+    "B_dry.wav": {
+      "bytes": 1361870,
+      "sha256": "302ff687772a1e55e67266bf0b5d6c0d8840014ddbb8d927ff42f7370b76abe9"
+    },
+    "B_equalized_classroom.wav": {
+      "bytes": 1361836,
+      "sha256": "ee3ef041b58eec85bef19481de0013037c97db1856a093430430ea95dd9d8fcf"
+    },
+    "B_equalized_corridor.wav": {
+      "bytes": 1361836,
+      "sha256": "d8163ec2394392103934fdb2eb0e11f7bbdf7faf1a383318324e501afd173618"
+    },
+    "B_reverb_classroom.wav": {
+      "bytes": 1650314,
+      "sha256": "94418765d95dfdf8b14be1d1f9fa8319e70212e1fc25083e811ba25139a8e55f"
+    },
+    "B_reverb_corridor.wav": {
+      "bytes": 1650314,
+      "sha256": "ba1edd14f0016efa5a2c3e5ae667043d56f7b2795a16ce66132cc3365d9f9ef9"
+    },
+    "C_03m.wav": {
+      "bytes": 1440044,
+      "sha256": "c75c6f630a9ed2ab05a1161b866948053d448efd0377fefbfe7c6ede17d0e48d"
+    },
+    "C_2m.wav": {
+      "bytes": 1440044,
+      "sha256": "0f82e82594d4c696bc23a7ff49d3b54d99a8ae5eb5981e089eaae1d89ee4cd60"
+    },
+    "D1_dual.wav": {
+      "bytes": 546892,
+      "sha256": "3bef880416ea59b585ec3ed0ca887a6ef2cf705987595e62863ad5ac8130acc7"
+    },
+    "rough.js": {
+      "bytes": 27762,
+      "sha256": "6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194"
+    },
+    "roughjs-LICENSE.txt": {
+      "bytes": 1068,
+      "sha256": "dca9a392272606ac748ac0976a2a1133f14eef841c27beaa51a844d53c56a09d"
+    }
+  },
+  "index_sha256": "875b41b8a6b1e41d492e46aadb375b0fc0c0015ebf6e40731427da8f078e6a7d",
+  "checks": {
+    "classroom": {
+      "convolution_max_error": 8.881784197001252e-16,
+      "alignment_delay_samples": 969,
+      "reference_snr_reproduced": true,
+      "representative_t10_reproduced": true
+    },
+    "corridor": {
+      "convolution_max_error": 1.3322676295501878e-15,
+      "alignment_delay_samples": 900,
+      "reference_snr_reproduced": true,
+      "representative_t10_reproduced": true
+    }
+  },
+  "animation": "Schematic timing only; receiver outputs are archived computed cases, not a live measurement",
+  "browser_visual_review": false
+}

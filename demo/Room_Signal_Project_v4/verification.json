@@ -1,0 +1,35 @@
+{
+  "pages": 18,
+  "cases": 84,
+  "animations": 12,
+  "errors": [],
+  "rough_shapes_verified": true,
+  "browser_visual_review": false,
+  "source_data_modified": false,
+  "source_git_base": "19bdd8670b3a8867f95790c3b3e842662f9f8386",
+  "numerical_checks": {
+    "classroom": {
+      "convolution_max_error": 8.881784197001252e-16,
+      "alignment_delay_samples": 969,
+      "reference_snr_reproduced": true,
+      "representative_t10_reproduced": true
+    },
+    "corridor": {
+      "convolution_max_error": 1.3322676295501878e-15,
+      "alignment_delay_samples": 900,
+      "reference_snr_reproduced": true,
+      "representative_t10_reproduced": true
+    }
+  },
+  "asset_hashes_verified": true,
+  "mono_48khz_audio_headers_verified": true,
+  "svg_visual_review": "Rendered EN/ZH phone/room/computer scene and measurement flow inspected for labels, arrow direction and clipping",
+  "full_browser_visual_review": false,
+  "live_microphone_or_camera_used": false,
+  "new_video_recorded": false,
+  "hand_drawn_library": "Rough.js 4.6.6 (MIT); fixed seeds",
+  "last_interaction_checks": "Room/noise selection, equalizer on/off, phone click, strong-noise failure, animation cancellation, language switch, 2 room audio references, 3 filter orders",
+  "final_v4_sources_self_contained": true,
+  "unpublished_v2_v3_pages_required": false,
+  "same_display_data_after_source_cleanup": true
+}

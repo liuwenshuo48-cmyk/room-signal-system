@@ -1,0 +1,547 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Room Signal v4 · GitHub & Operation Manual</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f3;color:#233c43;font:15px/1.8 "Segoe UI","Microsoft YaHei",sans-serif}header{background:#fff;border-bottom:1px solid #d9e1dc;padding:18px 4vw;position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center}.brand{font-size:17px;font-weight:750;letter-spacing:.06em}.controls{display:flex;gap:8px}.controls button,.controls a{font:inherit;padding:7px 13px;border:1px solid #cbd9cf;border-radius:6px;background:white;color:#256a5a;text-decoration:none;cursor:pointer}.wrap{max-width:1440px;margin:auto;display:grid;grid-template-columns:255px minmax(0,1fr);gap:28px;padding:25px}aside{position:sticky;top:100px;height:calc(100vh - 125px);overflow:auto;font-size:12px}aside ul{list-style:none;padding-left:12px}aside>nav>div>ul{padding:0}aside a{display:block;text-decoration:none;color:#58746d;padding:3px 0}aside a:hover{color:#0d6955}article{background:#fff;border:1px solid #dbe3dc;border-radius:10px;padding:25px 35px;min-width:0}h1{font-size:30px;line-height:1.3}h2{font-size:22px;color:#1c6656;margin-top:35px;border-bottom:1px solid #dce6de;padding-bottom:8px}h3{font-size:17px;margin-top:25px}h1,h2,h3{scroll-margin-top:95px}table{width:100%;border-collapse:collapse;font-size:13px;margin:18px 0}th,td{border:1px solid #dbe3dc;text-align:left;padding:9px 11px;overflow-wrap:anywhere}th{background:#edf4ee}pre{background:#edf2ee;border:1px solid #dbe3dc;border-radius:6px;padding:15px;overflow:auto;line-height:1.6}code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}a{color:#16755e}p,li{overflow-wrap:anywhere}.lang-zh{display:none}body[data-language=zh] .lang-en{display:none}body[data-language=zh] .lang-zh{display:block}body[data-language=en] #choose-en,body[data-language=zh] #choose-zh{background:#236c5a;color:white}@media(max-width:850px){.wrap{display:block;padding:12px}aside{position:static;height:auto;max-height:220px;margin-bottom:20px}article{padding:20px}h1{font-size:24px}header{padding:12px}.brand{font-size:14px}.controls a{display:none}}@media print{header,aside{display:none}.wrap{display:block;padding:0}article{border:0;padding:0}pre{white-space:pre-wrap}h2,h3{break-after:avoid}}</style></head><body data-language="en"><header><div class="brand">ROOM SIGNAL / USER GUIDE</div><div class="controls"><a href="index.html">Open demo / 打开演示</a><button id="choose-en" type="button" aria-pressed="true">English</button><button id="choose-zh" type="button" aria-pressed="false">中文</button></div></header><div class="wrap"><aside><nav class="lang-en"><div class="toc">
+<ul>
+<li><a href="#en-1-get-the-program-from-github">1. Get the program from GitHub</a></li>
+<li><a href="#en-2-files-and-runtime">2. Files and runtime</a></li>
+<li><a href="#en-3-launch-and-general-controls">3. Launch and general controls</a></li>
+<li><a href="#en-4-operations-in-the-nine-sections">4. Operations in the nine sections</a><ul>
+<li><a href="#en-41-overview">4.1 Overview</a></li>
+<li><a href="#en-42-measure">4.2 Measure</a></li>
+<li><a href="#en-43-reverb">4.3 Reverb</a></li>
+<li><a href="#en-44-principles">4.4 Principles</a></li>
+<li><a href="#en-45-dual-link">4.5 Dual link</a></li>
+<li><a href="#en-46-over-air">4.6 Over-air</a></li>
+<li><a href="#en-47-ber">4.7 BER</a></li>
+<li><a href="#en-48-mitigation">4.8 Mitigation</a></li>
+<li><a href="#en-49-conclusions">4.9 Conclusions</a></li>
+</ul>
+</li>
+<li><a href="#en-5-parameters-and-statuses">5. Parameters and statuses</a></li>
+<li><a href="#en-6-audio-and-display-controls">6. Audio and display controls</a></li>
+<li><a href="#en-7-troubleshooting">7. Troubleshooting</a></li>
+<li><a href="#en-8-local-data-files">8. Local data files</a></li>
+</ul>
+</div>
+</nav><nav class="lang-zh"><div class="toc">
+<ul>
+<li><a href="#zh-1-github">1. 从 GitHub 获取程序</a></li>
+<li><a href="#zh-2">2. 文件与运行环境</a></li>
+<li><a href="#zh-3">3. 启动与通用操作</a></li>
+<li><a href="#zh-4">4. 九个板块的操作</a><ul>
+<li><a href="#zh-41">4.1 项目总览</a></li>
+<li><a href="#zh-42">4.2 房间测量</a></li>
+<li><a href="#zh-43">4.3 卷积混响</a></li>
+<li><a href="#zh-44">4.4 调制与串扰</a></li>
+<li><a href="#zh-45">4.5 双路通信</a></li>
+<li><a href="#zh-46">4.6 空气实测</a></li>
+<li><a href="#zh-47">4.7 误码率</a></li>
+<li><a href="#zh-48">4.8 抗回声</a></li>
+<li><a href="#zh-49">4.9 项目结论</a></li>
+</ul>
+</li>
+<li><a href="#zh-5">5. 参数和状态含义</a></li>
+<li><a href="#zh-6">6. 音频与显示控制</a></li>
+<li><a href="#zh-7">7. 故障处理</a></li>
+<li><a href="#zh-8">8. 本地数据文件</a></li>
+</ul>
+</div>
+</nav></aside><main><article id="content-en" class="lang-en"><h1 id="en-room-signal-v4-github-download-and-program-operation">Room Signal v4: GitHub download and program operation</h1>
+<p>This guide explains how to obtain the program from GitHub and operate its controls.</p>
+<h2 id="en-1-get-the-program-from-github">1. Get the program from GitHub</h2>
+<p>Repository: <a href="https://github.com/liuwenshuo48-cmyk/room-signal-system">liuwenshuo48-cmyk/room-signal-system</a>. Program directory: <code>demo/Room_Signal_Project_v4/</code>.</p>
+<p>With Git installed, run in PowerShell:</p>
+<pre><code class="language-powershell">git clone https://github.com/liuwenshuo48-cmyk/room-signal-system.git &quot;E:\信号与系统\room-signal-system&quot;
+</code></pre>
+<p>If that directory is already a checkout of this repository, update it with:</p>
+<pre><code class="language-powershell">git -C &quot;E:\信号与系统\room-signal-system&quot; pull --ff-only
+</code></pre>
+<p>Confirm that <code>demo/Room_Signal_Project_v4/index.html</code> and <code>assets/</code> exist after updating. If they are absent, the current branch does not contain the program. If Git reports an existing directory or local modifications, check the checkout state. These commands do not force an overwrite.</p>
+<h2 id="en-2-files-and-runtime">2. Files and runtime</h2>
+<p>Core directory:</p>
+<pre><code class="language-text">room-signal-system/
+  demo/
+    Room_Signal_Project_v4/
+      index.html
+      Open_Demo.cmd
+      USER_GUIDE.html
+      USER_GUIDE.md
+      USER_GUIDE.zh-CN.md
+      README.md
+      README.zh-CN.md
+      assets/
+        rough.js
+        roughjs-LICENSE.txt
+        A_sweep.wav
+        B_dry.wav
+        B_reverb_classroom.wav
+        B_reverb_corridor.wav
+        B_equalized_classroom.wav
+        B_equalized_corridor.wav
+        C_03m.wav
+        C_2m.wav
+        D1_dual.wav
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>Program entry</td>
+</tr>
+<tr>
+<td><code>Open_Demo.cmd</code></td>
+<td>Windows launcher</td>
+</tr>
+<tr>
+<td><code>assets/</code></td>
+<td>Audio and sketch-rendering resources</td>
+</tr>
+<tr>
+<td><code>USER_GUIDE.html</code></td>
+<td>Bilingual operation manual</td>
+</tr>
+<tr>
+<td><code>USER_GUIDE.md</code>, <code>USER_GUIDE.zh-CN.md</code></td>
+<td>English and Chinese text manuals</td>
+</tr>
+</tbody>
+</table>
+<p>Keep <code>assets/</code> beside <code>index.html</code>. Chrome or Edge can open the program. Viewing requires no Python, npm or local server. It works offline once the repository files are available locally.</p>
+<h2 id="en-3-launch-and-general-controls">3. Launch and general controls</h2>
+<ol>
+<li>Enter <code>E:\信号与系统\room-signal-system\demo\Room_Signal_Project_v4\</code>.</li>
+<li>Double-click <code>index.html</code>, or use <code>Open_Demo.cmd</code> on Windows.</li>
+<li>English is default. Click 中文 at the top right to switch, or English to return.</li>
+<li>Use the nine top tabs to change sections. Switching sections resets the animation and rebuilds the display.</li>
+<li><code>Ctrl+0</code> resets browser zoom; <code>Ctrl++</code> / <code>Ctrl+-</code> changes it. <code>F11</code> enters or exits full screen. On narrow windows, navigation wraps and side-by-side panels stack.</li>
+</ol>
+<p>The program does not automatically open a microphone or camera or autoplay audio. Audio playback is controlled by each player's button.</p>
+<h2 id="en-4-operations-in-the-nine-sections">4. Operations in the nine sections</h2>
+<h3 id="en-41-overview">4.1 Overview</h3>
+<p>The page shows Measure → Shape → Communicate, with a phone, room and computer diagram.</p>
+<ol>
+<li>Select a unit, classroom or corridor channel.</li>
+<li>Choose No added noise or waveform SNR of 30, 15, 0, -15 or -30 dB.</li>
+<li>Enable Known-IR equalizer for the equalized receiver result; disable it for the raw result.</li>
+<li>Click the drawn phone or Send OUC + HELLO.</li>
+<li>Over approximately 4.4 seconds, the display advances through framing, modulation, propagation and decoding. The right panel then shows both messages and CRC status or failure reasons.</li>
+<li>Select a Measure, Shape or Communicate card to open that section.</li>
+<li>Expand Packet structure to view the OUC frame bits and field description.</li>
+</ol>
+<p>Changing conditions, language or section resets an unfinished animation. With reduced motion enabled, results appear immediately.</p>
+<p>The animation is schematic and not scaled to physical propagation time. The program displays the selected previously computed receiver output, rather than acquiring live sound or recomputing the acoustic channel. Room reflections are suppressed for the unit channel.</p>
+<h3 id="en-42-measure">4.2 Measure</h3>
+<ul>
+<li>The top flow shows sweep, room/devices, recording and deconvolution.</li>
+<li>The left plot shows relative frequency responses; the right shows first-take IR envelopes.</li>
+<li>Below are the mean, sample SD and count for three T10-extrapolated RT60 estimates.</li>
+<li>The excitation player supports playing, pausing and seeking the sweep reference.</li>
+</ul>
+<p>Frequency response is relative. IR envelopes are not sound-pressure measurements; peak positions are affected by preprocessing. A's across-take RT60 statistics differ from the representative-IR values in the next section.</p>
+<h3 id="en-43-reverb">4.3 Reverb</h3>
+<ol>
+<li>Select Classroom or Corridor.</li>
+<li>The three players contain dry, convolved and equalized voice.</li>
+<li>Use playback, pause and the seek bar. Players can overlap and must be paused individually.</li>
+<li>The left panel contains envelopes; the right shows independently normalized Welch spectra.</li>
+<li>The lower-right metrics give representative-IR RT60 and correlation-aligned reference reconstruction SNR.</li>
+</ol>
+<p>Changing rooms updates audio, plots and values and rebuilds the players. Playback files are peak-normalized independently. Reference reconstruction SNR is not over-air communication SNR.</p>
+<h3 id="en-44-principles">4.4 Principles</h3>
+<ul>
+<li>Left: 440 Hz message and 4 kHz DSB-SC waveform.</li>
+<li>Right: theoretical and simulated signed gain from a two-tone phase experiment.</li>
+<li>The filter-order selector below switches order 2, 4 or 8 and updates leakage versus carrier spacing for both receivers.</li>
+</ul>
+<p>More negative leakage power ratio means less leakage. The phase plot uses a 100/200 Hz two-tone experiment, separate from the 440 Hz modulation data.</p>
+<h3 id="en-45-dual-link">4.5 Dual link</h3>
+<ol>
+<li>Select a channel and waveform SNR: 42 combinations.</li>
+<li>The left panel compares both messages and CRC or failure reasons before/after equalization.</li>
+<li>The analysis underneath updates for the selected condition.</li>
+<li>The right panel shows transmitted, channel-plus-noise and equalized envelopes.</li>
+<li>Expand Receiver parameters &amp; input for bandwidths, preamble, seed and IR filename.</li>
+</ol>
+<p>SNR includes silence and convolution tails over the full received waveform. Envelope panels use independent arbitrary-amplitude scales. Switching conditions loads the corresponding computed result.</p>
+<h3 id="en-46-over-air">4.6 Over-air</h3>
+<p>The cards show C's 0.3 m trial, C's 2 m trial and D1's dual-link trial.</p>
+<ul>
+<li>Each card contains acquisition conditions, decoded text and receiver status.</li>
+<li>Use its player to play, pause or seek the archived waveform.</li>
+<li>The 0.3 m case recovers OUC; the 2 m case lacks a reliable preamble; D1's case recovers OUC / HELLO.</li>
+</ul>
+<p>This is archived playback, not live browser acquisition. Without synchronization, payload BER is unavailable, not zero.</p>
+<h3 id="en-47-ber">4.7 BER</h3>
+<ul>
+<li>Left: white-noise baseline and room model versus equivalent received Eb/N0.</li>
+<li>Right: symbol-rate sweep at 15 dB received waveform SNR.</li>
+<li>Each point contains 10,240 random bits.</li>
+<li>Open log-axis markers place zero observed errors at 1/N; they do not assert that the true BER equals 1/N.</li>
+</ul>
+<p>This is D2's single-link long-sequence experiment, with receiver and noise definitions distinct from the dual-link short-frame cases.</p>
+<h3 id="en-48-mitigation">4.8 Mitigation</h3>
+<p>The table lists method, active-symbol baud, guard, raw rate, error count and BER. Highlighted rows are 20 baud + 10 ms guard and known-IR equalization with ε = 0.01. Below are their rate and result summaries.</p>
+<p>The table is a separate single-link experiment using the same classroom IR and reference receiver-noise variance. Raw rates exclude framing, pilot and synchronization overhead. The guarded format is not added to the dual-packet receiver.</p>
+<h3 id="en-49-conclusions">4.9 Conclusions</h3>
+<p>This section summarizes room measurement, convolution and communication results, showing key values, the shared processing chain and the conditions under which conclusions apply. It has no parameter inputs.</p>
+<h2 id="en-5-parameters-and-statuses">5. Parameters and statuses</h2>
+<table>
+<thead>
+<tr>
+<th>Field or status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>48 kHz</td>
+<td>48,000 samples per second</td>
+</tr>
+<tr>
+<td>50 baud</td>
+<td>50 BPSK symbols per second, 20 ms per symbol</td>
+</tr>
+<tr>
+<td>4 / 7 kHz</td>
+<td>Carrier frequencies</td>
+</tr>
+<tr>
+<td>No added noise</td>
+<td>No extra simulated white noise; room distortion may still exist</td>
+</tr>
+<tr>
+<td>Known-IR equalizer</td>
+<td>Uses the exact impulse response of this simulated channel</td>
+</tr>
+<tr>
+<td>CRC passed</td>
+<td>Current packet passed frame validation</td>
+</tr>
+<tr>
+<td>Sync-word mismatch / no reliable preamble</td>
+<td>Acquisition failed; decoded text may be empty</td>
+</tr>
+<tr>
+<td>Payload BER unavailable</td>
+<td>No complete comparable payload; not zero errors</td>
+</tr>
+<tr>
+<td>Zero observed errors</td>
+<td>No errors in this compared batch; not a universally zero BER</td>
+</tr>
+<tr>
+<td>RT60 (T10)</td>
+<td>Reverberation-time estimate extrapolated from an early 10 dB decay segment</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-6-audio-and-display-controls">6. Audio and display controls</h2>
+<p>Players use native browser controls: play, pause and seeking. Volume-control visibility depends on browser and window width. System settings select the output device and master volume. Players do not automatically exclude one another.</p>
+<p>Language changes update text without altering source data. Language or tab changes rebuild the current display, so animation state and audio position may reset.</p>
+<h2 id="en-7-troubleshooting">7. Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No local v4 directory</td>
+<td>Check whether the GitHub branch contains <code>demo/Room_Signal_Project_v4/</code>, then update the checkout</td>
+</tr>
+<tr>
+<td>Git reports an existing target directory</td>
+<td>Update an existing checkout; distinguish unrelated same-named directories</td>
+</tr>
+<tr>
+<td>Missing phone or flow diagram</td>
+<td>Check <code>assets/rough.js</code> and keep assets next to the HTML</td>
+</tr>
+<tr>
+<td>WAV fails or is silent</td>
+<td>Check the file, muted tab, system output and volume</td>
+</tr>
+<tr>
+<td>Overlapping audio</td>
+<td>Pause unwanted players individually</td>
+</tr>
+<tr>
+<td>Animation ends immediately</td>
+<td>Check reduced motion; this mode directly displays the result</td>
+</tr>
+<tr>
+<td>Empty decoded text</td>
+<td>Check selected condition and failure reason; some cases deliberately fail reception</td>
+</tr>
+<tr>
+<td>Layout wide or text small</td>
+<td>Use browser zoom and scrolling; Ctrl+0 restores normal zoom</td>
+</tr>
+<tr>
+<td>GitHub only shows source</td>
+<td>Open the downloaded checkout's <code>index.html</code> locally</td>
+</tr>
+<tr>
+<td>A terminal appears on launch</td>
+<td>The CMD file is a launcher; opening <code>index.html</code> directly is also supported</td>
+</tr>
+</tbody>
+</table>
+<h2 id="en-8-local-data-files">8. Local data files</h2>
+<p><code>provenance.json</code> records sources and numerical checks; <code>verification.json</code> records software-test coverage. They do not control page operation. Sketches use Rough.js, with its license in <code>assets/roughjs-LICENSE.txt</code>.</p></article><article id="content-zh" class="lang-zh"><h1 id="zh-room-signal-v4github">Room Signal v4：GitHub 下载与程序操作说明</h1>
+<p>本说明介绍如何从 GitHub 获取程序，以及页面中各项功能的操作方式。</p>
+<h2 id="zh-1-github">1. 从 GitHub 获取程序</h2>
+<p>仓库：<a href="https://github.com/liuwenshuo48-cmyk/room-signal-system">liuwenshuo48-cmyk/room-signal-system</a>。程序目录为 <code>demo/Room_Signal_Project_v4/</code>。</p>
+<p>获取仓库需要已安装 Git。在 PowerShell 中运行：</p>
+<pre><code class="language-powershell">git clone https://github.com/liuwenshuo48-cmyk/room-signal-system.git &quot;E:\信号与系统\room-signal-system&quot;
+</code></pre>
+<p>如果该目录已经是本仓库的本地副本，使用以下命令更新：</p>
+<pre><code class="language-powershell">git -C &quot;E:\信号与系统\room-signal-system&quot; pull --ff-only
+</code></pre>
+<p>更新后确认存在 <code>demo/Room_Signal_Project_v4/index.html</code> 和 <code>assets/</code>。如果目录不存在，当前分支尚未包含该程序。如果 Git 报告目录已存在或存在本地改动，先核对当前目录状态；上述命令不包含强制覆盖操作。</p>
+<h2 id="zh-2">2. 文件与运行环境</h2>
+<p>程序核心目录：</p>
+<pre><code class="language-text">room-signal-system/
+  demo/
+    Room_Signal_Project_v4/
+      index.html
+      Open_Demo.cmd
+      USER_GUIDE.html
+      USER_GUIDE.md
+      USER_GUIDE.zh-CN.md
+      README.md
+      README.zh-CN.md
+      assets/
+        rough.js
+        roughjs-LICENSE.txt
+        A_sweep.wav
+        B_dry.wav
+        B_reverb_classroom.wav
+        B_reverb_corridor.wav
+        B_equalized_classroom.wav
+        B_equalized_corridor.wav
+        C_03m.wav
+        C_2m.wav
+        D1_dual.wav
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>程序入口</td>
+</tr>
+<tr>
+<td><code>Open_Demo.cmd</code></td>
+<td>Windows 启动入口</td>
+</tr>
+<tr>
+<td><code>assets/</code></td>
+<td>音频与手绘流程图所需资源</td>
+</tr>
+<tr>
+<td><code>USER_GUIDE.html</code></td>
+<td>可切换中英文的操作说明</td>
+</tr>
+<tr>
+<td><code>USER_GUIDE.md</code>、<code>USER_GUIDE.zh-CN.md</code></td>
+<td>英文、中文文本说明</td>
+</tr>
+</tbody>
+</table>
+<p><code>assets/</code> 必须与 <code>index.html</code> 保持相邻。程序使用浏览器运行，Chrome 或 Edge 可打开；运行网页不需要 Python、npm 或本地服务器。代码和资源获取完成后可离线使用。</p>
+<h2 id="zh-3">3. 启动与通用操作</h2>
+<ol>
+<li>进入 <code>E:\信号与系统\room-signal-system\demo\Room_Signal_Project_v4\</code>。</li>
+<li>双击 <code>index.html</code>，或在 Windows 中双击 <code>Open_Demo.cmd</code>。</li>
+<li>页面默认英文。点击右上角“中文”切换中文，点击 English 切回。</li>
+<li>点击顶部九个标签切换板块。切换板块会重置当前动画并重建界面。</li>
+<li>浏览器 <code>Ctrl+0</code> 恢复默认缩放，<code>Ctrl++</code>／<code>Ctrl+-</code> 调整缩放；<code>F11</code> 进入或退出全屏。窗口较窄时，标签会换行，左右面板会改为上下排列。</li>
+</ol>
+<p>程序不自动打开麦克风或摄像头，也不自动播放声音。音频使用各自的播放按钮控制。</p>
+<h2 id="zh-4">4. 九个板块的操作</h2>
+<h3 id="zh-41">4.1 项目总览</h3>
+<p>页面显示“测量 → 利用 → 对抗”的三段结构，以及手机、房间和电脑流程图。</p>
+<ol>
+<li>在“信道”中选择单位信道、教室或走廊案例。</li>
+<li>在“波形信噪比”中选择无附加噪声、30、15、0、−15 或 −30 dB。</li>
+<li>勾选“已知 IR 均衡”时使用均衡后的结果；取消勾选使用未均衡结果。</li>
+<li>点击手绘手机或“发送 OUC + HELLO”。</li>
+<li>动画约 4.4 秒，依次显示组帧、调制、传播、解码；右侧随后显示两路文字和 CRC／失败原因。</li>
+<li>点击下方“测量”“利用”“对抗”模块可进入对应板块。</li>
+<li>展开“数据包结构”可查看 OUC 的帧比特及字段说明。</li>
+</ol>
+<p>选择条件、切换语言或板块会重置未完成动画。系统启用减少动态效果时，结果直接显示。</p>
+<p>动画是流程示意，时间不按真实传播时间缩放。程序读取所选条件的已计算接收结果，不实时采集或重新计算声学信道。单位信道不显示房间反射动画。</p>
+<h3 id="zh-42">4.2 房间测量</h3>
+<ul>
+<li>上方显示扫频、房间与设备、录音、反卷积的处理流程。</li>
+<li>左图显示教室、走廊相对频率响应；右图显示第一次测量的 IR 包络。</li>
+<li>下方显示三次测量的 T10 外推 RT60 均值、样本标准差和试次数。</li>
+<li>“测量激励”中的播放器可播放、暂停或拖动扫频参考。</li>
+</ul>
+<p>频响为相对值；IR 包络不是声压，主峰位置受预处理影响。A 的 RT60 为逐次测量统计，区别于下一板块的代表性 IR 结果。</p>
+<h3 id="zh-43">4.3 卷积混响</h3>
+<ol>
+<li>使用房间下拉框选择教室或走廊。</li>
+<li>三个播放器分别对应干声、卷积混响、均衡后音频。</li>
+<li>点击播放或暂停，使用进度条定位片段。多个播放器可同时播放，需分别暂停。</li>
+<li>左侧显示三种音频的时域包络；右侧显示各自归一化的 Welch 频谱。</li>
+<li>右下显示代表性 IR 的 RT60，以及互相关对齐的参考恢复 SNR。</li>
+</ol>
+<p>切换房间会更新音频、图表和数值，并重建播放器。试听文件分别做峰值归一化。参考恢复 SNR 不等同于空气通信 SNR。</p>
+<h3 id="zh-44">4.4 调制与串扰</h3>
+<ul>
+<li>左图显示 440 Hz 消息与 4 kHz DSB-SC 波形。</li>
+<li>右图显示双音相位实验的理论、仿真带符号增益。</li>
+<li>下方滤波阶数下拉框可选 2、4、8 阶；切换后更新两路的载波间隔—泄漏功率比曲线。</li>
+</ul>
+<p>泄漏功率比越负表示泄漏越小。相位图使用 100／200 Hz 双音实验，与 440 Hz 调制图是不同数据。</p>
+<h3 id="zh-45">4.5 双路通信</h3>
+<ol>
+<li>选择信道和波形 SNR，共 42 种组合。</li>
+<li>左侧并排显示均衡前、均衡后的两路文字及 CRC 或失败原因。</li>
+<li>结果下方分析随当前条件更新。</li>
+<li>右侧显示发送、经过信道与噪声、均衡后的信号包络。</li>
+<li>展开“接收参数与输入来源”查看带宽、前导、种子和 IR 文件名。</li>
+</ol>
+<p>SNR 按包含静音和尾部的完整接收波形定义。包络图纵轴独立，单位为任意幅度。切换条件显示该条件的已计算结果。</p>
+<h3 id="zh-46">4.6 空气实测</h3>
+<p>三张卡片分别显示 C 的 0.3 m 试次、C 的 2 m 试次、D1 的双路试次。</p>
+<ul>
+<li>卡片给出原始采集条件、解码文字和接收状态。</li>
+<li>使用卡片中的播放器播放、暂停或定位归档录音。</li>
+<li>0.3 m 案例恢复 OUC；2 m 案例未检测到可靠前导；D1 案例恢复 OUC／HELLO。</li>
+</ul>
+<p>这些是归档实测回放，不是网页正在进行现场采集。未同步时载荷 BER 不可用，不能记为零。</p>
+<h3 id="zh-47">4.7 误码率</h3>
+<ul>
+<li>左图为白噪声基线与房间模型，横轴为接收等效 Eb/N0。</li>
+<li>右图为 15 dB 接收波形 SNR 下的符号速率扫描。</li>
+<li>每点使用 10,240 个随机比特。</li>
+<li>对数图中，零观测误码用 1/N 位置的空心点标记；不表示真实 BER 等于 1/N。</li>
+</ul>
+<p>该板块为 D2 单路长序列实验，接收与噪声定义区别于双路短帧实验。</p>
+<h3 id="zh-48">4.8 抗回声</h3>
+<p>表格列出方法、有效段波特率、保护间隔、原始速率、误码数和 BER。高亮行为 20 波特＋10 ms 保护间隔、ε＝0.01 已知 IR 均衡。下方显示两者的速率和结果摘要。</p>
+<p>表格来自同一条教室 IR、相同参照噪声方差下的独立单路实验。原始速率不含帧头、导频和同步开销；保护间隔未加入双路短消息接收器。</p>
+<h3 id="zh-49">4.9 项目结论</h3>
+<p>页面汇总测量、卷积处理和通信结果，列出主要数据、共同处理流程及结论成立的条件。该板块无参数输入。</p>
+<h2 id="zh-5">5. 参数和状态含义</h2>
+<table>
+<thead>
+<tr>
+<th>字段或状态</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>48 kHz</td>
+<td>每秒 48,000 个采样点</td>
+</tr>
+<tr>
+<td>50 baud</td>
+<td>每秒 50 个 BPSK 符号，每符号 20 ms</td>
+</tr>
+<tr>
+<td>4／7 kHz</td>
+<td>两路载波频率</td>
+</tr>
+<tr>
+<td>无附加噪声</td>
+<td>不额外加入模拟白噪声，不代表没有房间失真</td>
+</tr>
+<tr>
+<td>已知 IR 均衡</td>
+<td>均衡器使用该仿真信道的精确冲激响应</td>
+</tr>
+<tr>
+<td>CRC 通过</td>
+<td>当前数据包通过帧校验</td>
+</tr>
+<tr>
+<td>同步字不匹配／未检出前导</td>
+<td>接收器未成功同步，文字可能为空</td>
+</tr>
+<tr>
+<td>载荷 BER 不可用</td>
+<td>无完整可比较载荷；不等于零误码</td>
+</tr>
+<tr>
+<td>零观测误码</td>
+<td>本批所比较比特未出现错误，不代表总体误码率恒为零</td>
+</tr>
+<tr>
+<td>RT60（T10）</td>
+<td>从早期 10 dB 衰减段外推的混响时间</td>
+</tr>
+</tbody>
+</table>
+<h2 id="zh-6">6. 音频与显示控制</h2>
+<p>播放器使用浏览器原生控件：播放、暂停、进度条；音量控件是否展开由浏览器和窗口宽度决定。输出设备与总音量由系统控制。多个播放器互不自动排斥。</p>
+<p>语言切换只更新界面文字，不改变源数据。语言或板块切换会重建当前界面，因此动画状态和音频播放位置可能重置。</p>
+<h2 id="zh-7">7. 故障处理</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本地没有 v4 目录</td>
+<td>核对 GitHub 当前分支是否已包含 <code>demo/Room_Signal_Project_v4/</code>，再更新本地仓库</td>
+</tr>
+<tr>
+<td>Git 提示目标目录存在</td>
+<td>已有仓库使用更新命令；其他同名目录需与仓库路径区分</td>
+</tr>
+<tr>
+<td>手机或流程图缺失</td>
+<td>检查 <code>assets/rough.js</code> 是否存在，<code>assets/</code> 是否仍与 HTML 相邻</td>
+</tr>
+<tr>
+<td>WAV 无法播放</td>
+<td>检查对应音频文件、标签页静音状态、系统输出设备与音量</td>
+</tr>
+<tr>
+<td>多段音频重叠</td>
+<td>分别暂停不需要的播放器</td>
+</tr>
+<tr>
+<td>动画直接结束</td>
+<td>检查系统减少动态效果设置；该模式直接显示结果</td>
+</tr>
+<tr>
+<td>某路文字为空</td>
+<td>核对当前条件及失败原因；部分场景本来就不能成功解码</td>
+</tr>
+<tr>
+<td>页面布局过宽或字太小</td>
+<td>使用浏览器缩放和滚动；Ctrl+0 恢复默认比例</td>
+</tr>
+<tr>
+<td>GitHub 页面只显示源码</td>
+<td>在本机打开已下载仓库中的 <code>index.html</code></td>
+</tr>
+<tr>
+<td>双击启动入口出现终端窗口</td>
+<td><code>Open_Demo.cmd</code> 是启动器；也可直接打开 <code>index.html</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="zh-8">8. 本地数据文件</h2>
+<p><code>provenance.json</code> 记录来源和数值复核，<code>verification.json</code> 记录软件测试范围。它们不改变页面功能。手绘图使用 Rough.js，许可保存在 <code>assets/roughjs-LICENSE.txt</code>。</p></article></main></div><script>function choose(lang){document.body.dataset.language=lang;document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.getElementById("choose-en").setAttribute("aria-pressed",String(lang==="en"));document.getElementById("choose-zh").setAttribute("aria-pressed",String(lang==="zh"));}document.getElementById("choose-en").onclick=()=>choose("en");document.getElementById("choose-zh").onclick=()=>choose("zh");</script></body></html>

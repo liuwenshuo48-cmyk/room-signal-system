@@ -1,0 +1,107 @@
+{
+  "version": "v4",
+  "distribution": "GitHub repository checkout",
+  "scope": "Presentation program and bilingual operation manual",
+  "files": [
+    {
+      "path": "assets/A_sweep.wav",
+      "bytes": 768044,
+      "sha256": "af9c380e8829a8f14b57aea4b513b2c93181fcf3760fa1c70026fabffe89e7ff"
+    },
+    {
+      "path": "assets/B_dry.wav",
+      "bytes": 1361870,
+      "sha256": "302ff687772a1e55e67266bf0b5d6c0d8840014ddbb8d927ff42f7370b76abe9"
+    },
+    {
+      "path": "assets/B_equalized_classroom.wav",
+      "bytes": 1361836,
+      "sha256": "ee3ef041b58eec85bef19481de0013037c97db1856a093430430ea95dd9d8fcf"
+    },
+    {
+      "path": "assets/B_equalized_corridor.wav",
+      "bytes": 1361836,
+      "sha256": "d8163ec2394392103934fdb2eb0e11f7bbdf7faf1a383318324e501afd173618"
+    },
+    {
+      "path": "assets/B_reverb_classroom.wav",
+      "bytes": 1650314,
+      "sha256": "94418765d95dfdf8b14be1d1f9fa8319e70212e1fc25083e811ba25139a8e55f"
+    },
+    {
+      "path": "assets/B_reverb_corridor.wav",
+      "bytes": 1650314,
+      "sha256": "ba1edd14f0016efa5a2c3e5ae667043d56f7b2795a16ce66132cc3365d9f9ef9"
+    },
+    {
+      "path": "assets/C_03m.wav",
+      "bytes": 1440044,
+      "sha256": "c75c6f630a9ed2ab05a1161b866948053d448efd0377fefbfe7c6ede17d0e48d"
+    },
+    {
+      "path": "assets/C_2m.wav",
+      "bytes": 1440044,
+      "sha256": "0f82e82594d4c696bc23a7ff49d3b54d99a8ae5eb5981e089eaae1d89ee4cd60"
+    },
+    {
+      "path": "assets/D1_dual.wav",
+      "bytes": 546892,
+      "sha256": "3bef880416ea59b585ec3ed0ca887a6ef2cf705987595e62863ad5ac8130acc7"
+    },
+    {
+      "path": "assets/rough.js",
+      "bytes": 27762,
+      "sha256": "6853af8619532f3939b156cd16824d2e14f31e71d3df306ad5558eeafacab194"
+    },
+    {
+      "path": "assets/roughjs-LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "dca9a392272606ac748ac0976a2a1133f14eef841c27beaa51a844d53c56a09d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1446104,
+      "sha256": "875b41b8a6b1e41d492e46aadb375b0fc0c0015ebf6e40731427da8f078e6a7d"
+    },
+    {
+      "path": "Open_Demo.cmd",
+      "bytes": 37,
+      "sha256": "c369a077a253e26e89b85071fb50bb426ab159e49027572d5f1f18497386f266"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 5862,
+      "sha256": "91ac4015b5ea8129fbb6d845ad1b2dc287125f6276b240562f88539d537bf54e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 917,
+      "sha256": "7c3c9edeccd137f7fe87b69a436ab01ef8fecf618467d8605417548a951de035"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "bytes": 894,
+      "sha256": "7d1b50a2133097ebb264ac3d8f5691747c70eaea4cf910b56bded2bd664a23cd"
+    },
+    {
+      "path": "USER_GUIDE.html",
+      "bytes": 29289,
+      "sha256": "a3cb66a3bc22c69872fcb96034816789ab0b41d53fe5dcea6fcf7e269421e640"
+    },
+    {
+      "path": "USER_GUIDE.md",
+      "bytes": 10056,
+      "sha256": "17fa40b3cea64335156d0d25b16f5ee033c8688e4d77b9f3eb20c9b22c908ef4"
+    },
+    {
+      "path": "USER_GUIDE.zh-CN.md",
+      "bytes": 9605,
+      "sha256": "e2ea5bc83428235ff7c85ca5da6dfa7f8ec21831a9939b2ca60278511e0e84d0"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 1384,
+      "sha256": "946bf05bdb31eeb1908eb19ebca1fee35863b8066301bdc3db7265ae586fb0a8"
+    }
+  ]
+}
