@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "video_file": "1211_C_phone_to_pc_single_dual_demo_v1.mp4",
+  "output_bytes": 7983597,
+  "output_sha256": "0cebc4784f9bfd5bb1c387486c6fa1a4fb1fe958122a70bbcf18e84cff41d31a",
+  "original_bytes": 59513286,
+  "original_sha256": "871d356c4d53b7dba858f1cc9220503fbe0b8755983ef47c16e8a7b9437abbff",
+  "format": {
+    "video": "H.264",
+    "audio": "AAC",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "container_duration_s_approx": 20.62
+  },
+  "full_audio_video_decode_passed": true,
+  "original_all_frames_decoded": 1226,
+  "visual_review": "Spaced samples and full-resolution single/dual success frames",
+  "visible_results": {
+    "single_4khz": "OUC / CRC passed",
+    "dual_4khz": "OUC / CRC passed",
+    "dual_7khz": "HELLO / CRC passed"
+  },
+  "initial_prior_failure_visible": true,
+  "recording_durations_from_ui_s_approx": [
+    5.37,
+    6.35
+  ],
+  "controlled_capture_metadata_complete": false,
+  "associated_new_capture_wav_json_independently_matched": false,
+  "speech_transcribed": false,
+  "trimmed": false,
+  "cropped": false,
+  "original_modified": false,
+  "private_source_path_published": false,
+  "submitted_by_user": true,
+  "final_S_acceptance_confirmed": false,
+  "repository_video_path": "demo/videos/1211_C_phone_to_pc_single_dual_demo_v1.mp4",
+  "release_modified": false,
+  "compression": "Two-pass H.264, target video rate 3 Mbit/s, AAC 128 kbit/s; no trimming/cropping",
+  "documentation_paths": [
+    "demo/videos/README.md",
+    "demo/videos/README.zh-CN.md"
+  ]
+}

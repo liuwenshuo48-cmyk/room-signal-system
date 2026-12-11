@@ -1,0 +1,4 @@
+# Preserve video and review evidence bytes.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.mp4 binary
+*.jpg binary

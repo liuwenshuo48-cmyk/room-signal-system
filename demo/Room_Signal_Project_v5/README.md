@@ -66,3 +66,7 @@ The service binds only loopback, not LAN; it checks Host/Origin and a session to
 ## 7. Verification scope
 
 Source API tests cover transmit WAVs, archived single success/failure, dual reception, 44.1 kHz conversion, saved files, access control and invalid input. Frontend tests mock microphone interfaces for permission, stop/release, cancellation and escaped text. They do not establish a new physical over-air success. Installer tests and independent fresh-PC status are recorded in the Release BUILD_MANIFEST.json.
+
+## Recorded operation example
+
+[Phone-to-computer video and review](../videos/README.md): a user-supplied clip shows new single-link OUC and dual-link OUC / HELLO results with CRC passed. The MP4 is stored in the repository under `demo/videos/`; it is distinct from archived model playback.
