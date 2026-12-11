@@ -1,0 +1,60 @@
+{
+  "server": {
+    "decoder_cases": [
+      {
+        "name": "clean_tx",
+        "status": true,
+        "text": [
+          "OUC"
+        ]
+      },
+      {
+        "name": "archived_C_success",
+        "status": true,
+        "text": [
+          "OUC"
+        ]
+      },
+      {
+        "name": "archived_C_failure",
+        "status": false,
+        "text": [
+          ""
+        ]
+      },
+      {
+        "name": "archived_D1_dual",
+        "status": true,
+        "text": [
+          "OUC",
+          "HELLO"
+        ]
+      }
+    ],
+    "resampling_44100_to_48000": true,
+    "origin_host_and_token_checks": true,
+    "invalid_audio_rejected": true,
+    "microphone_opened": false,
+    "captures_saved_to_user_output": false
+  },
+  "frontend": {
+    "tabs": 10,
+    "languages": 2,
+    "no_automatic_microphone": true,
+    "manual_capture_mocked": true,
+    "auto_stop_and_decode": true,
+    "language_keeps_capture": true,
+    "device_cleanup_and_navigation_cancellation": true,
+    "late_permission_cleanup": true,
+    "permission_denial_feedback": true,
+    "decoded_text_escaped": true,
+    "physical_microphone_tested": false
+  },
+  "audio_worklet_mono_and_silent_output_checked": true,
+  "v4_archived_data_unchanged": true,
+  "old_capture_statistics_modified": false,
+  "actual_browser_permission_tested": false,
+  "physical_phone_to_microphone_tested": false,
+  "new_audio_or_video_recorded_by_agent": false,
+  "pushed": false
+}

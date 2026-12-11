@@ -1,0 +1,16 @@
+{
+  "version": "v5",
+  "base_v4_sha256": "875b41b8a6b1e41d492e46aadb375b0fc0c0015ebf6e40731427da8f078e6a7d",
+  "live_capture_tested_on_physical_microphone": false,
+  "transmit_files": {
+    "single": {
+      "source": "materials/C/06_tools/tx/1204_C_OUC_v1.wav",
+      "sha256": "57bd4b807ae2c3a73ad384d11ee4f3db0c38c2c93f3fc66208bdcafc8cb22ea2"
+    },
+    "dual": {
+      "source": "materials/D1/01_\u53cc\u8def\u9891\u5206\u590d\u7528_v3/results/play.wav",
+      "sha256": "c1f580256cd67b6947bfa60125c6bf98c72635a387fe24fc4db4d50f55987fa4"
+    }
+  },
+  "index_sha256": "c4105f26fc0f0aaac4f42e27e8a8a3d514d06aee26702fc0563509bf73d251f1"
+}
