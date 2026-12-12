@@ -1,0 +1,6 @@
+Metric,Classroom,Corridor
+Mean_T10_RT60_s,0.7435,0.8704
+RT60_std_s,0.0207,0.0170
+RT60_CV_percent,2.78,1.95
+Response_4kHz_dB,-8.2311,-7.9148
+Response_7kHz_dB,-10.5018,-14.6056
