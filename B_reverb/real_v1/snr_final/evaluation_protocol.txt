@@ -1,0 +1,27 @@
+Final SNR evaluation protocol
+
+Reference: original dry audio.
+Sample rate: 48000 Hz.
+
+Before and after equalization:
+1. Maximum absolute cross-correlation alignment.
+2. Delay search range: +/- 100 ms.
+3. Zero padding to match reference length.
+4. Least-squares amplitude matching.
+5. Reconstruction SNR calculation.
+
+The experiment uses measured room impulse responses
+for offline convolution and known-IR inverse filtering.
+
+The results do not represent actual over-the-air
+recovery performance.
+
+The 20 dB noise condition is a controlled experiment
+using artificially added white noise.
+
+Existing equalized WAV outputs are evaluated.
+The original regularization parameters and experiment
+results are preserved without modification.
+
+This evaluation supersedes previous SNR summary
+values for the final before-and-after comparison.
