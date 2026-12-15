@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T10:42:57.225275</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.36 195.048 
+L 226.944 195.048 
+Q 247.68 195.048 247.68 183.384 
+L 247.68 132.192 
+Q 247.68 120.528 226.944 120.528 
+L 63.36 120.528 
+Q 42.624 120.528 42.624 132.192 
+L 42.624 183.384 
+Q 42.624 195.048 63.36 195.048 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f4f2; stroke: #c9d8d3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 253.1385 158.112 
+Q 253.440015 158.112 252.06448 158.112 
+" clip-path="url(#pf58ea847bb)" style="fill: none; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 245.66448 154.912 
+L 252.06448 158.112 
+L 245.66448 161.312 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #849d9d; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 278.784 195.048 
+L 442.368 195.048 
+Q 463.104 195.048 463.104 183.384 
+L 463.104 132.192 
+Q 463.104 120.528 442.368 120.528 
+L 278.784 120.528 
+Q 258.048 120.528 258.048 132.192 
+L 258.048 183.384 
+Q 258.048 195.048 278.784 195.048 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f4f2; stroke: #c9d8d3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 468.5625 158.112 
+Q 468.864015 158.112 467.48848 158.112 
+" clip-path="url(#pf58ea847bb)" style="fill: none; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 461.08848 154.912 
+L 467.48848 158.112 
+L 461.08848 161.312 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #849d9d; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 494.208 195.048 
+L 657.792 195.048 
+Q 678.528 195.048 678.528 183.384 
+L 678.528 132.192 
+Q 678.528 120.528 657.792 120.528 
+L 494.208 120.528 
+Q 473.472 120.528 473.472 132.192 
+L 473.472 183.384 
+Q 473.472 195.048 494.208 195.048 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f4f2; stroke: #c9d8d3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 683.9865 158.112 
+Q 684.288015 158.112 682.91248 158.112 
+" clip-path="url(#pf58ea847bb)" style="fill: none; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 676.51248 154.912 
+L 682.91248 158.112 
+L 676.51248 161.312 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #849d9d; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 709.632 195.048 
+L 873.216 195.048 
+Q 893.952 195.048 893.952 183.384 
+L 893.952 132.192 
+Q 893.952 120.528 873.216 120.528 
+L 709.632 120.528 
+Q 688.896 120.528 688.896 132.192 
+L 688.896 183.384 
+Q 688.896 195.048 709.632 195.048 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f4f2; stroke: #c9d8d3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 899.4105 158.112 
+Q 899.712015 158.112 898.33648 158.112 
+" clip-path="url(#pf58ea847bb)" style="fill: none; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 891.93648 154.912 
+L 898.33648 158.112 
+L 891.93648 161.312 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #849d9d; stroke: #849d9d; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 925.056 195.048 
+L 1088.64 195.048 
+Q 1109.376 195.048 1109.376 183.384 
+L 1109.376 132.192 
+Q 1109.376 120.528 1088.64 120.528 
+L 925.056 120.528 
+Q 904.32 120.528 904.32 132.192 
+L 904.32 183.384 
+Q 904.32 195.048 925.056 195.048 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f4f2; stroke: #c9d8d3; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 63.36 395.928 
+L 541.44 395.928 
+Q 562.176 395.928 562.176 384.264 
+L 562.176 277.344 
+Q 562.176 265.68 541.44 265.68 
+L 63.36 265.68 
+Q 42.624 265.68 42.624 277.344 
+L 42.624 384.264 
+Q 42.624 395.928 63.36 395.928 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #fbfcfc; stroke: #d4e0e1; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 610.56 395.928 
+L 1088.64 395.928 
+Q 1109.376 395.928 1109.376 384.264 
+L 1109.376 277.344 
+Q 1109.376 265.68 1088.64 265.68 
+L 610.56 265.68 
+Q 589.824 265.68 589.824 277.344 
+L 589.824 384.264 
+Q 589.824 395.928 610.56 395.928 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #fbfcfc; stroke: #d4e0e1; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 63.36 571.536 
+L 1088.64 571.536 
+Q 1109.376 571.536 1109.376 559.872 
+L 1109.376 451.008 
+Q 1109.376 439.344 1088.64 439.344 
+L 63.36 439.344 
+Q 42.624 439.344 42.624 451.008 
+L 42.624 559.872 
+Q 42.624 571.536 63.36 571.536 
+z
+" clip-path="url(#pf58ea847bb)" style="fill: #f0f6f3; stroke: #d5e4dc; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 29px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="576" y="45.021732" transform="rotate(-0 576 45.021732)">One recording, two messages recovered</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #687f88" x="576" y="75.741094" transform="rotate(-0 576 75.741094)">D1 successful recording #2 · trial2.wav · 48 kHz · 50 baud</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #233c46" x="51.84" y="110.372047" transform="rotate(-0 51.84 110.372047)">01  Transmission and reception</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="145.152" y="152.205094" transform="rotate(-0 145.152 152.205094)">Text encoding</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #586f78" x="145.152" y="176.926156" transform="rotate(-0 145.152 176.926156)">OUC / HELLO → bits</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="360.576" y="152.205094" transform="rotate(-0 360.576 152.205094)">BPSK + mixing</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #586f78" x="360.576" y="176.926156" transform="rotate(-0 360.576 176.926156)">4 kHz + 7 kHz</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="576" y="152.205094" transform="rotate(-0 576 152.205094)">Speaker playback</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #586f78" x="576" y="176.926156" transform="rotate(-0 576 176.926156)">Two channels at once</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="791.424" y="152.205094" transform="rotate(-0 791.424 152.205094)">Room + recording</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #586f78" x="791.424" y="176.926156" transform="rotate(-0 791.424 176.926156)">Echo + noise → WAV</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #233c46" x="1006.848" y="152.21275" transform="rotate(-0 1006.848 152.21275)">Separate + decode</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #586f78" x="1006.848" y="176.919457" transform="rotate(-0 1006.848 176.919457)">Filter → sync → bits</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #687f88" x="576" y="220.335457" transform="rotate(-0 576 220.335457)">Schematic above; results below are re-decoded from the same real recording.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #233c46" x="51.84" y="254.219912" transform="rotate(-0 51.84 254.219912)">02  Actual results from one recording</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 31px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #3674ad" x="302.4" y="307.386203" transform="rotate(-0 302.4 307.386203)">4 kHz → OUC</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 19px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #176c50" x="302.4" y="344.201549" transform="rotate(-0 302.4 344.201549)">Correct message · CRC passed</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #687f88" x="302.4" y="371.967457" transform="rotate(-0 302.4 371.967457)">Preamble score 0.847 · Payload 3 bytes</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 31px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #227b69" x="849.6" y="307.386203" transform="rotate(-0 849.6 307.386203)">7 kHz → HELLO</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 19px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #176c50" x="849.6" y="344.201549" transform="rotate(-0 849.6 344.201549)">Correct message · CRC passed</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #687f88" x="849.6" y="371.967457" transform="rotate(-0 849.6 371.967457)">Preamble score 0.632 · Payload 5 bytes</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #233c46" x="51.84" y="425.948047" transform="rotate(-0 51.84 425.948047)">03  Interpretation</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #233c46" x="74.88" y="474.630275" transform="rotate(-0 74.88 474.630275)">Frequency division: separate frequency bands carry two messages in one recording.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #176c50" x="74.88" y="507.030275" transform="rotate(-0 74.88 507.030275)">Success: both recovered texts match the sent messages, and both CRC checks pass.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 15px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #687f88" x="74.88" y="539.430275" transform="rotate(-0 74.88 539.430275)">Scope: feasible for this trial; one success does not establish reliability across rooms or distances.</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #6c8088" x="51.84" y="607.198156" transform="rotate(-0 51.84 607.198156)">Source: D1 / field / trial2.wav (full path in README)</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 14px; font-family: 'Microsoft YaHei'; text-anchor: end; fill: #6c8088" x="1100.16" y="607.191457" transform="rotate(-0 1100.16 607.191457)">Archived over-air recording review</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf58ea847bb">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

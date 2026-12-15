@@ -1,0 +1,16 @@
+[
+  {
+    "language": "en",
+    "text_bounds": "passed",
+    "text_collisions": "passed",
+    "axes_alignment": "not applicable: single canvas",
+    "minimum_font_pt": 14
+  },
+  {
+    "language": "zh-CN",
+    "text_bounds": "passed",
+    "text_collisions": "passed",
+    "axes_alignment": "not applicable: single canvas",
+    "minimum_font_pt": 14
+  }
+]

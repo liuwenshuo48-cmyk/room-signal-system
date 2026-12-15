@@ -1,0 +1,3 @@
+﻿录音路径,距离(m),手机音量(约%),接收版本,解码文字,CRC状态,载荷BER,前导分数
+data/raw/C/1204_C_d03_v2.wav,0.3,50.0,C_modem.rx + sync；Git 91d27f2,OUC,通过,0.0,0.762183
+data/raw/C/1204_C_d20_v1.wav,2.0,50,C_modem.rx + sync；Git 91d27f2,未解出,未到达（未同步）,缺测,0.308623

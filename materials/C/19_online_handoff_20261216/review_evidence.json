@@ -1,0 +1,92 @@
+{
+  "prepared_on": "2026-12-13",
+  "planned_meeting": "2026-12-16",
+  "online_meeting_completed": false,
+  "records": [
+    {
+      "recording": "data/raw/C/1204_C_d03_v2.wav",
+      "distance_m": "0.3",
+      "volume_percent_estimate": "50.0",
+      "room": "宿舍",
+      "phone": "iPhone 15 Pro",
+      "receiver": "C_modem.rx + C_modem.sync.receive_packet",
+      "code_snapshot": "91d27f207512da33f534622ea97560db4c43cb23",
+      "fs_hz": 48000,
+      "fc_hz": 4000,
+      "baud": 50,
+      "decoded_text": "OUC",
+      "crc_status": "passed",
+      "preamble_detected": true,
+      "preamble_score": 0.76218278627258,
+      "reason": "CRC passed",
+      "payload_ber": 0.0,
+      "payload_ber_status": "available",
+      "wav_sha256": "c75c6f630a9ed2ab05a1161b866948053d448efd0377fefbfe7c6ede17d0e48d"
+    },
+    {
+      "recording": "data/raw/C/1204_C_d20_v1.wav",
+      "distance_m": "2.0",
+      "volume_percent_estimate": "50",
+      "room": "宿舍",
+      "phone": "iPhone 15 Pro",
+      "receiver": "C_modem.rx + C_modem.sync.receive_packet",
+      "code_snapshot": "91d27f207512da33f534622ea97560db4c43cb23",
+      "fs_hz": 48000,
+      "fc_hz": 4000,
+      "baud": 50,
+      "decoded_text": "",
+      "crc_status": "not_reached",
+      "preamble_detected": false,
+      "preamble_score": 0.30862344013246934,
+      "reason": "no reliable preamble",
+      "payload_ber": null,
+      "payload_ber_status": "missing",
+      "wav_sha256": "0f82e82594d4c696bc23a7ff49d3b54d99a8ae5eb5981e089eaae1d89ee4cd60"
+    }
+  ],
+  "receiver_source_sha256": {
+    "C_modem/sync.py": "b4091f199073dde63402c6436087f02397df23f49b252840a4435ebdb6cf6ef0",
+    "common/modem.py": "e10a89486144cd1e89d14ec3095eb2d5ecc45286817a0ce6ce6686adec5896f1",
+    "C_modem/field_trials.py": "6410ee3f4c9ab90b234fa2ec752828573b80f992536f5596bb4ae4d8cf883ad1"
+  },
+  "dual_recording": "materials/D1/01_双路频分复用_v3/field/trial2.wav",
+  "dual_wav_sha256": "3bef880416ea59b585ec3ed0ca887a6ef2cf705987595e62863ad5ac8130acc7",
+  "dual_results": [
+    {
+      "ok": true,
+      "text": "OUC",
+      "reason": "CRC passed",
+      "preamble_start_sample": 81704,
+      "frame_start_sample": 100904,
+      "phase_deg": -158.30179339218589,
+      "detection_score": 0.8474361247145477,
+      "frame_bits": 56,
+      "payload_bytes": 3
+    },
+    {
+      "ok": true,
+      "text": "HELLO",
+      "reason": "CRC passed",
+      "preamble_start_sample": 81686,
+      "frame_start_sample": 100886,
+      "phase_deg": 129.5141960047267,
+      "detection_score": 0.6317098594370587,
+      "frame_bits": 72,
+      "payload_bytes": 5
+    }
+  ],
+  "dual_duration_s": 5.695979166666667,
+  "D1_figure_review_confirmed": true,
+  "D1_confirmation": {
+    "verified_on": "2026-12-15",
+    "source_commit": "6b7062a74d1adb9b64583a0444b04efc9762b603",
+    "document": "materials/D1/02_online_handoff_20261216/README.zh-CN.md",
+    "same_Chinese_figure_blob": "23da7ee8393bdc6bc35d197f190dd76ba2cf5fee",
+    "scope": "D1 confirms archived decode results and the Chinese display; not M acceptance"
+  },
+  "latest_remote_check": {
+    "checked_on": "2026-12-15",
+    "commit": "6b7062a74d1adb9b64583a0444b04efc9762b603",
+    "receiver_and_C_recordings_unchanged": true
+  }
+}

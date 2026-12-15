@@ -1,0 +1,51 @@
+{
+  "total_trials": 2,
+  "decode_attempts": 2,
+  "groups": [
+    {
+      "source": "acoustic",
+      "reference_digest": "b0b8445ec09785ef4f006ddc1a035ff778e377df0a479a49840e34d4d8ecdada",
+      "carrier_hz": 4000,
+      "baud": 50,
+      "distance_m": 0.3,
+      "volume_percent": 50.0,
+      "room": "宿舍",
+      "phone": "iPhone 15 Pro",
+      "microphone": "麦克风阵列 (Realtek(R) Audio)",
+      "trials": 1,
+      "crc_passes": 1,
+      "reference_trials": 1,
+      "message_successes": 1,
+      "ber_evaluable_trials": 1,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 24,
+      "crc_pass_rate": 1.0,
+      "reference_message_success_rate": 1.0,
+      "conditional_payload_ber": 0.0,
+      "ber_unavailable_trials": 0
+    },
+    {
+      "source": "acoustic",
+      "reference_digest": "b0b8445ec09785ef4f006ddc1a035ff778e377df0a479a49840e34d4d8ecdada",
+      "carrier_hz": 4000,
+      "baud": 50,
+      "distance_m": 2.0,
+      "volume_percent": 50.0,
+      "room": "宿舍",
+      "phone": "iPhone 15 Pro",
+      "microphone": "麦克风阵列 (Realtek(R) Audio)",
+      "trials": 1,
+      "crc_passes": 0,
+      "reference_trials": 1,
+      "message_successes": 0,
+      "ber_evaluable_trials": 0,
+      "payload_bit_errors": 0,
+      "payload_bits_compared": 0,
+      "crc_pass_rate": 0.0,
+      "reference_message_success_rate": 0.0,
+      "conditional_payload_ber": null,
+      "ber_unavailable_trials": 1
+    }
+  ],
+  "note": "Same input/reference/receiver/source is counted once using latest metadata. BER is conditional on sync and complete reference payload; CRC failures are not excluded"
+}
