@@ -1,0 +1,24 @@
+[
+  {
+    "ok": true,
+    "text": "OUC",
+    "reason": "CRC passed",
+    "preamble_start_sample": 81704,
+    "frame_start_sample": 100904,
+    "phase_deg": -158.30179339218589,
+    "detection_score": 0.8474361247145477,
+    "frame_bits": 56,
+    "payload_bytes": 3
+  },
+  {
+    "ok": true,
+    "text": "HELLO",
+    "reason": "CRC passed",
+    "preamble_start_sample": 81686,
+    "frame_start_sample": 100886,
+    "phase_deg": 129.5141960047267,
+    "detection_score": 0.6317098594370588,
+    "frame_bits": 72,
+    "payload_bytes": 5
+  }
+]

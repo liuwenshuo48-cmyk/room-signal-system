@@ -1,0 +1,22 @@
+[
+  {
+    "ok": true,
+    "text": "OUC",
+    "reason": "CRC passed",
+    "preamble_start_sample": 46857,
+    "frame_start_sample": 66057,
+    "phase_deg": 112.26533586268246,
+    "detection_score": 0.6911823019778499,
+    "frame_bits": 56,
+    "payload_bytes": 3
+  },
+  {
+    "ok": false,
+    "text": "",
+    "reason": "sync word mismatch",
+    "preamble_start_sample": 46845,
+    "frame_start_sample": 66045,
+    "phase_deg": 46.11176237395242,
+    "detection_score": 0.7549045820118122
+  }
+]

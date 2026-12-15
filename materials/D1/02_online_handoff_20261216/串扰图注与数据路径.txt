@@ -1,0 +1,5 @@
+﻿串扰在已知起点、无附加噪声的短帧测试中测得。两路帧长为 56 和 72 bit，采样率 48 kHz，符号速率 50 baud。串扰为两帧重叠时段内，邻路泄漏功率与本路信号功率之比取常用对数后乘以 10，功率均在接收滤波器输出端测量。
+
+原始曲线 https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/main/materials/D1/01_双路频分复用_v3/results/crosstalk.svg
+逐点数据 https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/main/materials/D1/01_双路频分复用_v3/results/sweep.csv
+图中左、右面板分别对应接收端 1、2。表中的 ber 按整帧统计，现场逐路记录的载荷 BER 只统计消息正文。

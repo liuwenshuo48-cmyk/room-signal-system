@@ -1,0 +1,42 @@
+﻿D1 双路频分复用  |  12 月 16 日第二次线上联调
+实际录音  2026 年 12 月 5 日    归档复核  12 月 15 日    仓库版本  d81aee0
+
+下载仓库后请完整解压。直接按下面的文件夹取用即可。网页是可选的离线预览，可用 Edge 或 Chrome 打开。
+
+01  D2 汇总
+打开 D2_逐路实测记录.txt，全选复制到 Excel 的 A1 单元格，按制表符分列。每次两路，共两次试验。
+第一次 7 kHz 已找到前导，随后同步字不匹配，CRC 未执行，载荷 BER 为“缺测”。
+
+02  M 登记
+trial1 和 trial2 分别对应第一、二次录音。M4A 为原录音，WAV 为解码输入，JSON 为原始输出。
+两次均在综合体南楼二楼走廊，华为 Pura 70 Ultra 位于 MateBook X Pro 上方，手机最大音量（按归档说明）。
+时间取自原始 M4A 创建时间，按北京时间换算。手机到电脑的距离为估计值，精确距离未记录。
+
+12 月 5 日 19:45:08　约 30 cm　trial1　退出码 1
+  4 kHz　OUC，CRC 通过，载荷 BER 0/24。
+  7 kHz　同步字不匹配，未解出 HELLO，CRC 未执行，载荷 BER 缺测。
+12 月 5 日 19:55:28　约 15 cm　trial2　退出码 0
+  4 kHz　OUC，CRC 通过，载荷 BER 0/24。
+  7 kHz　HELLO，CRC 通过，载荷 BER 0/40。
+
+03  C 和汇报同学
+共用一张 4800 × 2700 中文 PNG，来自 C 的离线交接包。原始输出见 trial2.json，解码输入见 trial2.wav。
+图中两路均来自第二次录音。第一次失败记录见 01、02。
+
+04  串扰曲线与数据
+中文 PNG 可用于汇报；crosstalk.svg 与 sweep.csv 为对应原图和 24 条扫描记录。
+图注：串扰在已知起点、无附加噪声的短帧测试中测得。扫描表统计整帧 BER，实测记录统计载荷 BER。
+
+复跑与追溯
+01 至 04 是方便取用的副本，同一条录音只统计一次。程序从团队仓库根目录运行，使用下列仓库相对路径。
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/field/trial1.wav
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/field/trial1.json
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/field/trial2.wav
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/field/trial2.json
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/results/crosstalk.svg
+https://github.com/liuwenshuo48-cmyk/room-signal-system/blob/d81aee02bc80222ae242933db6eb2bfd738494d6/materials/D1/01_双路频分复用_v3/results/sweep.csv
+
+安装好 numpy、scipy 和 matplotlib 后，在团队仓库根目录逐条运行：
+python -m D1_fdm.fdm_v3.demo --recording "materials/D1/01_双路频分复用_v3/field/trial1.wav"
+python -m D1_fdm.fdm_v3.demo --recording "materials/D1/01_双路频分复用_v3/field/trial2.wav"
+python -m D1_fdm.fdm_v3.demo
