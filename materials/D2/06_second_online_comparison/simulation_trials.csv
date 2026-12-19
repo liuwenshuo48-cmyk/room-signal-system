@@ -1,0 +1,295 @@
+﻿mode,ir,snr_db,trial,method,fc_hz,crc_pass,decoded_text,bit_errors,bits_compared,payload_ber,reason
+dual,unit,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,no_added_noise,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,2,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,3,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,2,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,3,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,unit,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,unit,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,1,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,2,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,3,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,1,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,2,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,3,raw,7000,False,,,0,,sync word mismatch
+dual,classroom_pos1_new_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take1_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,1,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,2,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,3,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,1,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,2,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,3,raw,7000,False,,1,40,0.025,frame CRC failed
+dual,classroom_pos1_new_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take2_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,2,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,3,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,1,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,2,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,3,raw,7000,True,HELLO,0,40,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,classroom_pos1_new_take3_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,no_added_noise,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,30,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,30,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,30,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,15,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,15,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take1_aligned_ir,15,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take1_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,no_added_noise,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,30,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,30,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,30,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,15,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,15,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take2_aligned_ir,15,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take2_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,no_added_noise,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,30,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,30,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,30,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,30,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,15,1,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,1,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,15,2,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,2,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+dual,corridor_pos1_take3_aligned_ir,15,3,raw,7000,False,,,0,,sync word mismatch
+dual,corridor_pos1_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+dual,corridor_pos1_take3_aligned_ir,15,3,known_ir_equalizer,7000,True,HELLO,0,40,0.0,CRC passed
+single,unit,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,unit,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,1,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,2,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,3,raw,4000,True,OUC,0,24,0.0,CRC passed
+single,classroom_pos1_new_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take1_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take1_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take2_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take2_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,no_added_noise,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,no_added_noise,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,30,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,30,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,30,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,30,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,30,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,30,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,15,1,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,15,1,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,15,2,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,15,2,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
+single,corridor_pos1_take3_aligned_ir,15,3,raw,4000,False,,,0,,no reliable preamble
+single,corridor_pos1_take3_aligned_ir,15,3,known_ir_equalizer,4000,True,OUC,0,24,0.0,CRC passed
